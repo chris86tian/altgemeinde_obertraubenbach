@@ -1,0 +1,41 @@
+# Soldaten des Ersten Weltkriegs aus der alten Gemeinde und aus Hötzing.
+# Quelle sind vor allem die amtlichen Verlustlisten. Deren Datum ist der Tag der Meldung, nicht der Todestag.
+gefallen:
+  - { name: "Götz", vorname: "Franz", ort: "Obertraubenbach", text: "6. Reserve-Infanterie-Regiment, gefallen am 10. September 1916 bei Körösmezö in den Karpaten", quelle: "stammrolle" }
+  - { name: "Heß", vorname: "Joseph", ort: "Obertraubenbach", text: "als tot gemeldet im Juli 1918", quelle: "verlustlisten", beleg: "Ausgabe 1994, S. 24894" }
+  - { name: "Hölzl", vorname: "Johann", ort: "Obertraubenbach", text: "12. Reserve-Infanterie-Regiment, als tot gemeldet im Mai 1916", quelle: "verlustlisten", beleg: "Ausgabe 991, S. 12662" }
+  - { name: "Höpfl", vorname: "Johann", ort: "Nanzing", text: "7. Infanterie-Regiment, seit Herbst 1916 vermisst, im Januar 1918 als tot gemeldet", quelle: "verlustlisten", beleg: "Ausgaben 1263 und 1772" }
+  - { name: "Jackermeyer", vorname: "Franz", ort: "Obertraubenbach", text: "in preußischen Diensten, als tot gemeldet im Juni 1918", quelle: "verlustlisten", beleg: "Ausgabe 1979, S. 24680" }
+  - { name: "Lausser", vorname: "Johann", ort: "Wulting", text: "21. Infanterie-Regiment, als tot gemeldet im Oktober 1916", quelle: "verlustlisten", beleg: "Ausgabe 1236, S. 15930" }
+  - { name: "Nerf", vorname: "Alois", ort: "Nanzing", text: "10. Reserve-Infanterie-Regiment, als tot gemeldet im Juni 1915", quelle: "verlustlisten", beleg: "Ausgabe 555, S. 7201" }
+  - { name: "Nerf", vorname: "Johann", ort: "Nanzing", text: "13. Reserve-Infanterie-Regiment, als tot gemeldet im August 1915", quelle: "verlustlisten", beleg: "Ausgabe 622, S. 8026" }
+  - { name: "Schmaderer", vorname: "Joseph", ort: "Obertraubenbach", text: "als tot gemeldet im September 1918", quelle: "verlustlisten", beleg: "Ausgabe 2106, S. 26315" }
+  - { name: "Schmaderer", vorname: "Joseph", ort: "Hötzing", text: "Landsturm-Infanterie-Bataillon Landshut, als tot gemeldet im März 1919", quelle: "verlustlisten", beleg: "Ausgabe 2370, S. 29685" }
+  - { name: "Schmidbauer", vorname: "Karl", ort: "Wulting", text: "20. Reserve-Infanterie-Regiment, als tot gemeldet im Februar 1916", quelle: "verlustlisten", beleg: "Ausgabe 870, S. 11181" }
+  - { name: "Schwarzfischer", vorname: "Max", ort: "Obertraubenbach", text: "in preußischen Diensten, zuvor zweimal verwundet, als tot gemeldet im Oktober 1917", quelle: "verlustlisten", beleg: "Ausgaben 1080, 1647 und 1686" }
+  - { name: "Seebauer", vorname: "Johann", ort: "Obertraubenbach", text: "1. Reserve-Feldartillerie-Regiment, 1916 verwundet, als tot gemeldet im August 1917", quelle: "verlustlisten", beleg: "Ausgaben 1178 und 1602" }
+vermisst:
+  - { name: "Biederer", vorname: "Georg", ort: "Obertraubenbach", text: "11. Infanterie-Regiment, als vermisst gemeldet im Mai 1919", quelle: "verlustlisten", beleg: "Ausgabe 2419, S. 30279" }
+  - { name: "Decker", vorname: "Joseph", ort: "Hötzing", text: "Infanterie-Leib-Regiment, als vermisst gemeldet im August 1916", quelle: "verlustlisten", beleg: "Ausgabe 1112, S. 14220" }
+  - { name: "Hirmer", vorname: "Joseph", ort: "Obertraubenbach", text: "17. Infanterie-Regiment, als vermisst gemeldet im November 1916", quelle: "verlustlisten", beleg: "Ausgabe 1259, S. 16235" }
+  - { name: "Ruhland", vorname: "Georg", ort: "Nanzing", text: "als vermisst gemeldet im September 1918. Auf dem Denkmal in Untertraubenbach steht ein Georg Ruhland mit dem Todesjahr 1916, ob er es ist, bleibt offen.", quelle: "verlustlisten", beleg: "Ausgabe 2104, S. 26285" }
+  - { name: "Ruhland", vorname: "Max", ort: "Obertraubenbach", text: "6. Infanterie-Regiment, als vermisst gemeldet im September 1916", quelle: "verlustlisten", beleg: "Ausgabe 1170, S. 15002" }
+zurueck:
+  - { name: "Auer", vorname: "Michael", ort: "Obertraubenbach", text: "zweimal verwundet", quelle: "verlustlisten" }
+  - { name: "Aumer", vorname: "Johann", ort: "Obertraubenbach", text: "gefangen 1917", quelle: "verlustlisten" }
+  - { name: "Berger", vorname: "Andreas", ort: "Hötzing", text: "verwundet 1914", quelle: "verlustlisten" }
+  - { name: "Berger", vorname: "Jakob", ort: "Hötzing", text: "verwundet 1918", quelle: "verlustlisten" }
+  - { name: "Hölzl", vorname: "Georg", ort: "Obertraubenbach", text: "verwundet 1915, gefangen 1916", quelle: "verlustlisten" }
+  - { name: "Kolbeck", vorname: "Johann", ort: "Kernmühle", text: "zweimal verwundet", quelle: "verlustlisten" }
+  - { name: "Lausser", vorname: "Max", ort: "Wulting", text: "verwundet 1914", quelle: "verlustlisten" }
+  - { name: "Laußner", vorname: "Joseph", ort: "Wulting", text: "verwundet 1918", quelle: "verlustlisten" }
+  - { name: "Nerf", vorname: "Max", ort: "Nanzing", text: "gefangen 1916", quelle: "verlustlisten" }
+  - { name: "Preis", vorname: "Alois", ort: "Obertraubenbach", text: "verwundet 1914", quelle: "verlustlisten" }
+  - { name: "Ruhland", vorname: "Johann", ort: "Obertraubenbach", text: "zweimal verwundet, gefangen", quelle: "verlustlisten" }
+  - { name: "Ruhland", vorname: "Joseph", ort: "Obertraubenbach", text: "gefangen 1916", quelle: "verlustlisten" }
+  - { name: "Schmaderer", vorname: "Ferdinand", ort: "Obertraubenbach", text: "gefangen 1917", quelle: "verlustlisten" }
+  - { name: "Schmaderer", vorname: "Michael", ort: "Obertraubenbach", text: "gefangen 1915", quelle: "verlustlisten" }
+  - { name: "Schmadner", vorname: "Joseph Georg", ort: "Obertraubenbach", text: "verwundet 1917", quelle: "verlustlisten" }
+  - { name: "Schneider", vorname: "Max", ort: "Obertraubenbach", text: "zweimal verwundet", quelle: "verlustlisten" }
+  - { name: "Schoirer", vorname: "Joseph", ort: "Obertraubenbach", text: "zweimal verwundet", quelle: "verlustlisten" }
+  - { name: "Schreiber", vorname: "Johann", ort: "Obertraubenbach", text: "gefangen 1917", quelle: "verlustlisten" }

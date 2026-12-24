@@ -142,7 +142,8 @@ ausgewertet:
     titel: "Denkmalprojekt: Kriegerdenkmal Untertraubenbach"
     art: Website
     link: "http://www.denkmalprojekt.org/2009/cham-untertraubenbach_wk1u2_bay.htm"
-    hinweis: "Übernommen aus der Familienforschung Götz."
+    abgerufen: "24.12.2026"
+    hinweis: "Abschrift von 2009. Die Heimatdörfer stehen nicht dabei."
   - id: verlustliste-rir6
     titel: "Denkmalprojekt: Verlustliste des Reserve-Infanterie-Regiments 6"
     art: Website
@@ -151,8 +152,9 @@ ausgewertet:
   - id: verlustlisten
     titel: "CompGen: Verlustlisten 1. Weltkrieg"
     art: Datenbank
+    abgerufen: "24.12.2026"
     link: "https://des.genealogy.net/eingabe-verlustlisten/search"
-    hinweis: "Übernommen aus der Familienforschung Götz."
+    hinweis: "Abschrift der amtlichen Listen, nach Heimatort durchsucht."
   - id: gda-tattenbach
     titel: "Staatsarchiv Landshut, Findbuch: Schlossarchiv Tattenbach"
     art: Archiv
@@ -171,6 +173,17 @@ ausgewertet:
     link: "http://www.eckert-familytree.de/index.php?route=%2Ftree%2Feckertvolz%2Ffamily%2FF330%2FAdam-Preis-Anna-Maria-Steinkirchner"
     abgerufen: "24.12.2026"
     hinweis: "Privater Online-Stammbaum ohne sichtbaren Beleg. Als Suchauszug gelesen."
+  - id: utb-archiv
+    titel: "untertraubenbach.com: Archiv"
+    art: Website
+    link: "https://www.untertraubenbach.com/archiv"
+    abgerufen: "24.12.2026"
+  - id: hdbg-1945
+    titel: "Haus der Bayerischen Geschichte: Wiederaufbauatlas, Cham"
+    art: Amtlich
+    link: "https://hdbg.eu/wiederaufbau/orte/detail/cham/101"
+    abgerufen: "24.12.2026"
+    hinweis: "Als Suchauszug gelesen."
 
 # Noch nicht eingesehen, aber vielversprechend
 offen:

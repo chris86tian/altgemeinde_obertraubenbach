@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import daten from 'virtual:inhalte'
 import Landschaft from './Landschaft.jsx'
 
-const { ereignisse, momente, hoefe, familien, namen, orte, quellen, seite } = daten
-const SEITEN = [['chronik', 'Chronik'], ['momente', 'Momente'], ['hoefe', 'Orte und Höfe'], ['familien', 'Familien'], ['quellen', 'Quellen'], ['mitmachen', 'Mitmachen']]
+const { ereignisse, momente, hoefe, familien, namen, gefallene, orte, quellen, seite } = daten
+const SEITEN = [['chronik', 'Chronik'], ['momente', 'Momente'], ['hoefe', 'Orte und Höfe'], ['familien', 'Familien'], ['gefallene', 'Gefallene'], ['quellen', 'Quellen'], ['mitmachen', 'Mitmachen']]
 const STATUS = {
   belegt: 'In einer amtlichen Quelle oder einem Nachschlagewerk nachgelesen.',
   überliefert: 'Steht in einer Darstellung aus zweiter Hand. Das Original haben wir noch nicht gesehen.',
@@ -157,13 +157,33 @@ const Familien = () => (
   </section>
 )
 
+const Soldaten = ({ liste }) => (
+  <dl className="namen">{liste.map((p, i) => (
+    <div key={i}><dt>{p.vorname} {p.name}</dt><dd>{p.ort}<br />{p.text}{p.beleg && <a className="nachweis" href={`#q-${p.quelle}`}>{p.beleg}</a>}{!p.beleg && <a className="nachweis" href={`#q-${p.quelle}`}>Quelle</a>}</dd></div>
+  ))}</dl>
+)
+const Gefallene = () => (
+  <section className="innen">
+    <div className="kopf"><h2>Im Ersten Weltkrieg geblieben</h2><p>{gefallene.gefallen.length} Tote sind aus Obertraubenbach, Nanzing, Wulting und Hötzing bekannt. Das Datum in den Verlustlisten ist der Tag der Meldung, gestorben sind die Männer oft Wochen oder Monate früher.</p></div>
+    <Soldaten liste={gefallene.gefallen} />
+    <div className="woerter"><h2>Vermisst</h2><p>Von diesen Männern nennen die Listen kein weiteres Schicksal.</p></div>
+    <Soldaten liste={gefallene.vermisst} />
+    <div className="woerter"><h2>Verwundet oder gefangen</h2>
+      <ul className="heimkehr">{gefallene.zurueck.map((p, i) => <li key={i}><strong>{p.vorname} {p.name}</strong>, {p.ort}, {p.text}</li>)}</ul></div>
+    <Belege ids={['verlustlisten', 'stammrolle', 'denkmal-utb']} />
+    <div className="woerter"><h2>Zweiter Weltkrieg</h2>
+      <p>Auf dem Denkmal in Untertraubenbach stehen auch die Toten und Vermissten von 1939 bis 1945, aber ohne Heimatdorf. Deshalb können wir sie noch nicht zuordnen. Die Namen stehen in der <a href={quelleNach['denkmal-utb'].link}>Abschrift des Denkmalprojekts</a>.</p>
+      <p>Haben Sie ein Sterbebild, einen Feldpostbrief oder ein Foto? <a href="#mitmachen">Dann helfen Sie uns bitte weiter.</a></p></div>
+  </section>
+)
+
 const Quellen = () => (
   <section className="innen">
     <div className="kopf"><h2>Woher wir das wissen</h2></div>
     <dl className="legende">{Object.entries(STATUS).map(([s, t]) => <div key={s}><dt><Status wert={s} /></dt><dd>{t}</dd></div>)}</dl>
     <ul className="quellen">{quellen.ausgewertet.map(q => {
       const n = ereignisse.filter(e => e.quellen.includes(q.id)).length
-      const pers = namen.personen.filter(p => p.quelle === q.id).length
+      const pers = [...namen.personen, ...Object.values(gefallene).flat()].filter(p => p.quelle === q.id).length
       return (
         <li key={q.id} id={`q-${q.id}`}>{q.link ? <a href={q.link}>{q.titel}</a> : <strong>{q.titel}</strong>}
           <span>{q.art}{q.abgerufen && `, abgerufen am ${q.abgerufen}`}{n > 0 && `, genannt bei ${n} ${n === 1 ? 'Ereignis' : 'Ereignissen'}`}{pers > 0 && `, genannt bei ${pers} ${pers === 1 ? 'Person' : 'Personen'}`}</span>{q.hinweis && <span>{q.hinweis}</span>}</li>
@@ -208,7 +228,7 @@ const Impressum = () => (
   </section>
 )
 
-const ANSICHT = { impressum: Impressum, chronik: Chronik, momente: Momente, hoefe: Hoefe, familien: Familien, quellen: Quellen, mitmachen: Mitmachen }
+const ANSICHT = { impressum: Impressum, chronik: Chronik, momente: Momente, hoefe: Hoefe, familien: Familien, gefallene: Gefallene, quellen: Quellen, mitmachen: Mitmachen }
 function ziel() {
   const h = decodeURIComponent(location.hash.slice(1))
   if (h.startsWith('q-')) return ['quellen', h]

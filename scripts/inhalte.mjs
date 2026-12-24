@@ -28,6 +28,7 @@ export function lade() {
     familien: ordner('familien'),
     orte: yml('orte.yml'),
     namen: yml('namen.yml'),
+    gefallene: yml('gefallene.yml'),
     quellen: yml('quellen.yml'),
     seite: yml('seite.yml'),
   }
@@ -59,6 +60,11 @@ export function lade() {
     pruefeQuellen(wo, p.quelle && [p.quelle])
     if (!ortsnamen.includes(p.ort)) fehler.push(`${wo}: Ort "${p.ort}" steht nicht in orte.yml.`)
     if (!p.was) fehler.push(`${wo}: was fehlt.`)
+  }
+  for (const p of Object.values(daten.gefallene).flat()) {
+    const wo = `gefallene.yml (${p.vorname} ${p.name})`
+    pruefeQuellen(wo, p.quelle && [p.quelle])
+    if (!ortsnamen.includes(p.ort)) fehler.push(`${wo}: Ort "${p.ort}" steht nicht in orte.yml.`)
   }
   return { daten, fehler }
 }
