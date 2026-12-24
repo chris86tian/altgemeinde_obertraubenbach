@@ -1,5 +1,6 @@
-# Allgemeine Angaben. Was in eckigen Klammern steht, bitte vor der Veröffentlichung ersetzen.
+# Allgemeine Angaben
 kontakt_name: "Christian Götz"
-kontakt_email: ""   # sobald eingetragen, erscheint sie unter Mitmachen
-impressum: "Christian Götz, [PLATZHALTER: Anschrift und E-Mail]"
+kontakt_email: "mail@christian-goetz.de"
+strasse: "Obertraubenbach 1B"
+ort: "93489 Schorndorf"
 meldung: "https://github.com/chris86tian/altgemeinde_obertraubenbach/issues/new/choose"

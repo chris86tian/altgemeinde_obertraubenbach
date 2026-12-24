@@ -184,7 +184,7 @@ const Mitmachen = () => (
         <p>Einen Fehler oder eine bessere Quelle können Sie auch <a href={seite.meldung}>öffentlich auf GitHub melden</a>, bitte ohne Angaben über Lebende.</p>
       </div>
       <div><h3>Darauf achten wir</h3><ul className="fragen">
-        <li>Über lebende Menschen steht hier nichts ohne deren schriftliche Einwilligung.</li>
+        <li>Über lebende Menschen steht hier nichts ohne deren schriftliche Einwilligung. Ausnahme: Familiennamen, die schon öffentlich mit einem Hof verbunden sind, etwa auf dessen Website.</li>
         <li>Bei Verstorbenen richten wir uns nach den Fristen der Standesämter: Geburten nach 110, Ehen nach 80, Sterbefälle nach 30 Jahren.</li>
         <li>Fotos zeigen wir nur, wenn die Rechte geklärt sind.</li>
         <li>Fehler korrigieren wir. Bitte melden Sie sie.</li>
@@ -193,7 +193,22 @@ const Mitmachen = () => (
   </section>
 )
 
-const ANSICHT = { chronik: Chronik, momente: Momente, hoefe: Hoefe, familien: Familien, quellen: Quellen, mitmachen: Mitmachen }
+const Impressum = () => (
+  <section className="innen impressum">
+    <div className="kopf"><h2>Impressum</h2></div>
+    <p>{seite.kontakt_name}<br />{seite.strasse}<br />{seite.ort}<br /><a href={`mailto:${seite.kontakt_email}`}>{seite.kontakt_email}</a></p>
+    <p>Verantwortlich für den Inhalt: {seite.kontakt_name}, Anschrift wie oben. Diese Seite ist ein privates Heimatprojekt ohne Werbung und ohne Verkauf.</p>
+    <h3>Texte weiterverwenden</h3>
+    <p>Die Texte dieser Chronik stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a>. Sie dürfen sie nutzen und verändern, wenn Sie „Chronik Obertraubenbach“ als Quelle nennen und das Ergebnis unter derselben Lizenz weitergeben.</p>
+    <h3>Datenschutz</h3>
+    <p>Verantwortlich ist {seite.kontakt_name}, Anschrift wie oben. Diese Seite setzt keine Cookies, zählt keine Besucher und lädt nichts von fremden Servern nach. Auch die Schriften liegen bei uns.</p>
+    <p>Die Seite liegt bei GitHub Pages (GitHub Inc., USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie Ihre IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Grundlage ist unser berechtigtes Interesse an einer sicheren Website (Art. 6 Abs. 1 f DSGVO). Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+    <p>Wenn Sie uns schreiben, nutzen wir Ihre Angaben nur, um zu antworten und Ihren Beitrag zu bearbeiten.</p>
+    <p>Sie können Auskunft, Berichtigung oder Löschung Ihrer Daten verlangen und der Verarbeitung widersprechen. Eine E-Mail genügt. Beschweren können Sie sich beim Bayerischen Landesamt für Datenschutzaufsicht.</p>
+  </section>
+)
+
+const ANSICHT = { impressum: Impressum, chronik: Chronik, momente: Momente, hoefe: Hoefe, familien: Familien, quellen: Quellen, mitmachen: Mitmachen }
 function ziel() {
   const h = decodeURIComponent(location.hash.slice(1))
   if (h.startsWith('q-')) return ['quellen', h]
@@ -220,7 +235,7 @@ export default function App() {
       </header>
       <nav id="inhalt" aria-label="Bereiche"><div>{SEITEN.map(([id, name]) => <a key={id} href={`#${id}`} aria-current={aktiv === id ? 'page' : undefined}>{name}</a>)}</div></nav>
       <main><Ansicht /></main>
-      <footer><div className="innen"><p>Chronik Obertraubenbach, ein Heimatprojekt. Stand: Dezember 2026.</p><p>Impressum: {seite.impressum}</p><p>Das Titelbild ist frei gezeichnet und zeigt keine historische Ansicht.</p></div></footer>
+      <footer><div className="innen"><p>Chronik Obertraubenbach, ein Heimatprojekt. Stand: Dezember 2026.</p><p><a href="#impressum">Impressum und Datenschutz</a></p><p>Das Titelbild ist frei gezeichnet und zeigt keine historische Ansicht.</p></div></footer>
     </>
   )
 }

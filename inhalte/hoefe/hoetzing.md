@@ -3,7 +3,7 @@ name: Gut Hötzing
 ort: Hötzing
 status: überliefert
 quellen: [wp-hoetzing, gut-hoetzing, denkmalliste, gda-pfleg]
-offen: "Zwischen 1447 und 1460 sowie zwischen Waltendorf und 1750 fehlen Jahreszahlen. Das 14. Jahrhundert ist nur grob gesichert."
+offen: "Zwischen 1447 und 1460 sowie zwischen Waltendorf und 1750 fehlen Jahreszahlen, ebenso die Besitzer zwischen der Familie Sauer und 2008. Das 14. Jahrhundert ist nur grob gesichert."
 besitzer:
   - { zeit: "13. Jh. bis vor 1338", name: "Hetzinger" }
   - { zeit: "1338 bis 1358", name: "Fras, danach Pülgl" }
@@ -21,5 +21,7 @@ besitzer:
   - { zeit: "nach 1812", name: "von Schacky" }
   - { zeit: "1830 bis 1881", name: "von Reitzenstein" }
   - { zeit: "ab 1881", name: "Josef und Anna Sauer" }
+  - { zeit: "2008 bis 2024", name: "Familie Stangl" }
+  - { zeit: "seit 2024", name: "Familie Herrmann" }
 ---
 Hötzing gehörte erst ab 1946 zur Gemeinde Obertraubenbach, ist aber der am besten dokumentierte Hof in ihrem Gebiet. Georg Ferdinand von Köck, um 1709 Besitzer, nennt das Archivverzeichnis Hofmarksherr. Er stiftete der Pfarrkirche Schorndorf vier Quatembermessen.
