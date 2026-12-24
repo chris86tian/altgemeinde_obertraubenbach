@@ -27,6 +27,7 @@ export function lade() {
     hoefe: ordner('hoefe'),
     familien: ordner('familien'),
     orte: yml('orte.yml'),
+    namen: yml('namen.yml'),
     quellen: yml('quellen.yml'),
     seite: yml('seite.yml'),
   }
@@ -52,5 +53,12 @@ export function lade() {
   }
   pruefeQuellen('orte.yml', daten.orte.quellen)
   for (const o of daten.orte.orte) if (o.quellen) pruefeQuellen(`orte.yml (${o.name})`, o.quellen)
+  const ortsnamen = daten.orte.orte.map(o => o.name)
+  for (const p of daten.namen.personen) {
+    const wo = `namen.yml (${p.vorname} ${p.name})`
+    pruefeQuellen(wo, p.quelle && [p.quelle])
+    if (!ortsnamen.includes(p.ort)) fehler.push(`${wo}: Ort "${p.ort}" steht nicht in orte.yml.`)
+    if (!p.was) fehler.push(`${wo}: was fehlt.`)
+  }
   return { daten, fehler }
 }

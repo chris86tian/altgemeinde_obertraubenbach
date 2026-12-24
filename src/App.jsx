@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import daten from 'virtual:inhalte'
 import Landschaft from './Landschaft.jsx'
 
-const { ereignisse, momente, hoefe, familien, orte, quellen, seite } = daten
+const { ereignisse, momente, hoefe, familien, namen, orte, quellen, seite } = daten
 const SEITEN = [['chronik', 'Chronik'], ['momente', 'Momente'], ['hoefe', 'Orte und Höfe'], ['familien', 'Familien'], ['quellen', 'Quellen'], ['mitmachen', 'Mitmachen']]
 const STATUS = {
   belegt: 'In einer amtlichen Quelle oder einem Nachschlagewerk nachgelesen.',
@@ -79,6 +79,15 @@ const Momente = () => (
   </section>
 )
 
+const WOERTER = [
+  ['Bauer', 'besaß einen ganzen Hof, in Altbayern die größte Hofklasse.'],
+  ['Halbbauer', 'hatte einen halben Hof, auch Hube genannt.'],
+  ['Söldner', 'lebte von einem kleinen Anwesen und meist von einem Handwerk dazu. Mit Soldaten hat das nichts zu tun.'],
+  ['Häusler', 'besaß ein Haus, aber kaum Grund.'],
+  ['Inwohner', 'wohnte zur Miete auf dem Hof eines anderen und arbeitete oft dort mit.'],
+  ['Zertrümmerung', 'hieß es, wenn ein Hof aufgeteilt und stückweise verkauft wurde.'],
+]
+
 const Hoefe = () => (
   <section className="innen">
     <div className="kopf"><h2>Zehn Orte, eine Gemeinde</h2><p>So war Obertraubenbach bis Ende 1971 zusammengesetzt.</p></div>
@@ -93,11 +102,42 @@ const Hoefe = () => (
         <ol className="besitzer">{h.besitzer.map((b, i) => <li key={i}><span>{b.zeit}</span><strong>{b.name}</strong></li>)}</ol>
       </article>
     ))}
+    <div className="woerter"><h2>Bauer, Söldner, Häusler</h2><dl>{WOERTER.map(([w, e]) => <div key={w}><dt>{w}</dt><dd>{e}</dd></div>)}</dl></div>
   </section>
 )
 
+function Register() {
+  const [ort, setOrt] = useState('')
+  const [suche, setSuche] = useState('')
+  const s = suche.trim().toLowerCase()
+  const treffer = namen.personen.filter(p => (!ort || p.ort === ort) && Object.values(p).join(' ').toLowerCase().includes(s))
+  const gruppen = Object.entries(Object.groupBy ? Object.groupBy(treffer, p => p.name) : treffer.reduce((a, p) => ({ ...a, [p.name]: [...(a[p.name] ?? []), p] }), {}))
+    .sort(([a], [b]) => a.localeCompare(b, 'de'))
+  return (
+    <section className="register">
+      <div className="kopf"><h2>Wer hier lebte</h2><p>{namen.personen.length} Menschen aus Archivverzeichnissen und Ahnenlisten.</p>
+        <div className="werkzeug">
+          <input id="namensuche" type="search" placeholder="Familienname suchen" aria-label="Personen durchsuchen" value={suche} onChange={e => setSuche(e.target.value)} />
+          <div className="filter" role="group" aria-label="Nach Ort filtern">
+            {['', ...new Set(namen.personen.map(p => p.ort))].map(o => <button key={o} aria-pressed={ort === o} onClick={() => setOrt(o)}>{o || 'Alle Orte'}</button>)}
+          </div>
+        </div></div>
+      {gruppen.length === 0 && <p>Diesen Namen haben wir noch nicht. <a href="#mitmachen">Kennen Sie die Familie?</a></p>}
+      <dl className="namen">{gruppen.map(([name, leute]) => (
+        <div key={name}><dt>{name}</dt>{leute.map((p, i) => (
+          <dd key={i}><strong>{p.vorname}</strong>, {p.ort}{p.stand && `, ${p.stand}`}<br />
+            {p.jahr && `${p.jahr}: `}{p.was}{p.hinweis && `. ${p.hinweis}`}
+            <a className="nachweis" href={`#q-${p.quelle}`}>{p.signatur ?? 'Quelle'}</a></dd>
+        ))}</div>
+      ))}</dl>
+      <p className="leise">{namen.hinweis}</p>
+    </section>
+  )
+}
+
 const Familien = () => (
   <section className="innen">
+    <Register />
     <div className="kopf"><h2>Familienlinien</h2><p>Lebende Personen erscheinen hier nur mit schriftlicher Einwilligung.</p></div>
     {familien.map(f => (
       <article key={f.id} className="familie">
@@ -113,7 +153,7 @@ const Familien = () => (
         <div className="fuss"><Status wert={f.status} /><Belege ids={f.quellen} /></div>
       </article>
     ))}
-    <p className="gross">Die Bauernfamilien aus Obertraubenbach, Nanzing und den Einöden fehlen noch. Dafür brauchen wir die Kirchenbücher und Ihre Stammbäume.</p>
+    <p className="gross">Für die Bauernfamilien fehlen noch die Verbindungen zwischen den Generationen. Dafür brauchen wir die Kirchenbücher und Ihre Stammbäume.</p>
   </section>
 )
 
@@ -123,9 +163,10 @@ const Quellen = () => (
     <dl className="legende">{Object.entries(STATUS).map(([s, t]) => <div key={s}><dt><Status wert={s} /></dt><dd>{t}</dd></div>)}</dl>
     <ul className="quellen">{quellen.ausgewertet.map(q => {
       const n = ereignisse.filter(e => e.quellen.includes(q.id)).length
+      const pers = namen.personen.filter(p => p.quelle === q.id).length
       return (
         <li key={q.id} id={`q-${q.id}`}><a href={q.link}>{q.titel}</a>
-          <span>{q.art}, abgerufen am {q.abgerufen}{n > 0 && `, genannt bei ${n} ${n === 1 ? 'Ereignis' : 'Ereignissen'}`}</span>{q.hinweis && <span>{q.hinweis}</span>}</li>
+          <span>{q.art}, abgerufen am {q.abgerufen}{n > 0 && `, genannt bei ${n} ${n === 1 ? 'Ereignis' : 'Ereignissen'}`}{pers > 0 && `, genannt bei ${pers} ${pers === 1 ? 'Person' : 'Personen'}`}</span>{q.hinweis && <span>{q.hinweis}</span>}</li>
       )
     })}</ul>
     <h2>Als Nächstes nachschlagen</h2>

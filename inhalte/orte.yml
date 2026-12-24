@@ -10,4 +10,4 @@ orte:
   - { name: Blendlseigen }
   - { name: Greinerhäusl }
   - { name: Hartlsölden }
-  - { name: Wulting }
+  - { name: Wulting, text: "Im 19. Jahrhundert leben hier unter anderem ein Häusler, ein Hirte und ein Schuhmacher.", quellen: [gda-heirat] }

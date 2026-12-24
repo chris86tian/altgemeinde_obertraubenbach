@@ -74,18 +74,66 @@ ausgewertet:
     link: "https://www.alleburgen.de/bd.php?id=6124"
     abgerufen: "24.12.2026"
     hinweis: "Private Burgendatenbank. Als Suchauszug gelesen."
+  - id: gda-heirat
+    titel: "Staatsarchiv Amberg, Findbuch: Ansässigmachung und Verehelichung, Landgericht Cham"
+    art: Archiv
+    link: "https://www.gda.bayern.de/service/findmitteldatenbank/Kapitel/40591647-cac9-4388-80cc-0d3786978357"
+    abgerufen: "24.12.2026"
+    hinweis: "Heiratsakten. Als Suchauszug gelesen, daher unvollständig. Für das ganze Verzeichnis braucht man ein Konto."
+  - id: gda-hoefe
+    titel: "Staatsarchiv Amberg, Findbuch: Gutszertrümmerungen, Landgericht Cham"
+    art: Archiv
+    link: "https://www.gda.bayern.de/service/findmitteldatenbank/Kapitel/e16288ec-c6fe-4e1a-aedb-eb68ed429878"
+    abgerufen: "24.12.2026"
+    hinweis: "Akten über geteilte Höfe. Als Suchauszug gelesen, daher unvollständig."
+  - id: gda-pfleg
+    titel: "Staatsarchiv Landshut, Findbuch: Pfleggericht Cham"
+    art: Archiv
+    link: "https://www.gda.bayern.de/service/findmitteldatenbank/Kapitel/eedce622-70d7-46a8-9eb4-1ea5565bff04"
+    abgerufen: "24.12.2026"
+    hinweis: "Akten vor 1803. Als Suchauszug gelesen."
+  - id: gda-urban
+    titel: "Staatsarchiv Landshut, Findbuch: Patrimonialgerichte"
+    art: Archiv
+    link: "https://www.gda.bayern.de/service/findmitteldatenbank/Kapitel/bc439e0a-6906-41c6-be8f-42d996e0fe1c"
+    abgerufen: "24.12.2026"
+    hinweis: "Als Suchauszug gelesen."
+  - id: gda-schambeck
+    titel: "Staatsarchiv Amberg, Findbuch: Ansässigmachung und Verehelichung (Akte Schambeck)"
+    art: Archiv
+    link: "https://www.gda.bayern.de/service/findmitteldatenbank/Kapitel/ddbb204b-70f7-4f62-ab5f-971086d4c39e"
+    abgerufen: "24.12.2026"
+    hinweis: "Als Suchauszug gelesen."
+  - id: archivportal
+    titel: "Archivportal-D: Akte Wolfgang Ruhland"
+    art: Archiv
+    link: "https://www.archivportal-d.de/item/OZ2SJDBRB55VX5A4QFVFUSIJIDKUMY3U"
+    abgerufen: "24.12.2026"
+    hinweis: "Als Suchauszug gelesen."
+  - id: haber
+    titel: "Heribert Haber: Nachfahrenliste Andreas Schwarzfischer, Gesellschaft für Familienforschung in der Oberpfalz"
+    art: Familienforschung
+    link: "https://www.gf-oberpfalz.de/service/forschernetzwerk/heribert-haber.html"
+    abgerufen: "24.12.2026"
+    hinweis: "Private Forschung nach Rodinger Kirchenbüchern. Als Suchauszug gelesen."
+  - id: forum-cham
+    titel: "Ahnenforschung.Net: Bayerische Ahnen und deren Orte, Landkreis Cham"
+    art: Familienforschung
+    link: "https://forum.ahnenforschung.net/forum/foren-f-r-bundesl-nder-der-bundesrepublik-deutschland/bayern-genealogie/12239-bayerische-ahnen-und-deren-orte-landkreis-cham"
+    abgerufen: "24.12.2026"
+    hinweis: "Forenbeitrag ohne Beleg."
 
 # Noch nicht eingesehen, aber vielversprechend
 offen:
   - titel: "Max Piendl: Das Landgericht Cham (Historischer Atlas von Bayern, Altbayern, Heft 8), München 1955"
-    warum: "Höfe und Grundherren, wichtig für Nanzing und Obermünster."
+    warum: "Nennt für jeden Ort die Höfe des 18. Jahrhunderts und ihre Grundherren. Bei der Bayerischen Staatsbibliothek digitalisiert, bitte dort nach Nanzing suchen."
   - titel: "Wolfgang Janka: Traubenbach - Trübenbach, in: Beiträge zur Geschichte im Landkreis Cham 24 (2007), S. 7 bis 20"
     warum: "Klärt den Ortsnamen und vermutlich die Urkunde von 1306."
   - titel: "Willibald Schmidt, Johann Brunner: Die Ortsnamen des Bezirksamtes Cham, in: Verhandlungen des Historischen Vereins für Oberpfalz und Regensburg 79 (1929), S. 65 bis 98"
     warum: "Ältere Namensformen der Ortsteile."
   - titel: "Kirchenbücher im Bischöflichen Zentralarchiv Regensburg"
     warum: "Taufen, Ehen, Sterbefälle: die Grundlage für Familienlinien. Die zuständige Pfarrei ist noch zu klären."
-  - titel: "Kataster und Grundsteuerakten im Staatsarchiv Amberg"
-    warum: "Hausnamen und Besitzerfolgen ab dem 19. Jahrhundert."
+  - titel: "Akten des Landgerichts Cham und Kataster im Staatsarchiv Amberg"
+    warum: "Eltern, Hof und Vermögen der Personen im Namensregister, dazu Hausnamen und Besitzerfolgen."
   - titel: "Protokollbücher und Festschriften der Vereine"
     warum: "Gründungsjahr der Feuerwehr, Feste, Namen."

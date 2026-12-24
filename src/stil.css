@@ -62,3 +62,7 @@ nav{position:static}.orte{columns:1}
 .zeitstrahl li{display:block;padding-left:36px}.zeitstrahl li::before{left:6px}.zeitstrahl li::after{left:0}.zeit{text-align:left;font-size:32px;margin-bottom:6px}
 .besitzer li{grid-template-columns:minmax(0,9em) minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.register{margin-bottom:80px}
+.namen{columns:3 300px;column-gap:48px;margin-bottom:20px}.namen div{break-inside:avoid;padding:14px 0;border-bottom:1px solid var(--linie)}
+.namen dt,.woerter dt{font:600 26px/1.1 Grenze,Georgia,serif}.namen dd{margin-top:6px}.nachweis{display:block;font-size:15px}
+.woerter{margin-top:72px}.woerter dl{columns:2 320px;column-gap:64px;margin-top:16px}.woerter dl div{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--linie)}
