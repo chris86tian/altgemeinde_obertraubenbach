@@ -7,7 +7,7 @@ Geschichte der alten Gemeinde Obertraubenbach (Landkreis Cham, selbstständig vo
 1. Passende Vorlage aus `vorlagen/` kopieren.
 2. In den Ordner unter `inhalte/` legen (`ereignisse`, `momente`, `hoefe` oder `familien`) und ausfüllen. Das geht direkt auf GitHub im Browser.
 3. Neue Quelle? Zuerst in `inhalte/quellen.yml` eintragen und das Kürzel im Eintrag nennen.
-4. Speichern. Die Seite baut sich neu. Fehlt eine Quelle, bricht der Bau mit einer klaren Meldung ab.
+4. Speichern. Sobald die Seite live ist (siehe unten), baut sie sich neu. Fehlt eine Quelle, bricht der Bau mit einer klaren Meldung ab.
 
 Einzelne Personen kommen als eine Zeile in `inhalte/namen.yml`.
 
@@ -23,6 +23,7 @@ Einzelne Personen kommen als eine Zeile in `inhalte/namen.yml`.
 - [ ] Kontakt und Impressum in `inhalte/seite.yml` eintragen
 - [ ] Lizenz festlegen
 - [ ] In den Repo-Einstellungen unter Pages "GitHub Actions" als Quelle wählen
+- [ ] In `.github/workflows/seite.yml` die Zeile mit `push` einkommentieren
 
 ## Lokal ansehen
 

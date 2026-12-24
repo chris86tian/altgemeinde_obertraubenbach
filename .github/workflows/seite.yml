@@ -1,6 +1,8 @@
 name: Seite veröffentlichen
+# Startet nur von Hand, bis Kontakt und Impressum eingetragen sind.
+# Danach die nächste Zeile einkommentieren, dann erscheint jede Änderung automatisch.
 on:
-  push: { branches: [main] }
+  # push: { branches: [main] }
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
