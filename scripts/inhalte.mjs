@@ -1,0 +1,56 @@
+// Liest alle Dateien aus inhalte/ und prüft sie. Wird vom Build und von "npm run pruefen" benutzt.
+import { readdirSync, readFileSync, existsSync } from 'node:fs'
+import { join, dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { parse } from 'yaml'
+
+export const wurzel = join(dirname(fileURLToPath(import.meta.url)), '..', 'inhalte')
+const THEMEN = ['Name', 'Gut Hötzing', 'Gemeinde', 'Dorfleben']
+const STATUS = ['belegt', 'überliefert', 'ungeklärt']
+
+function ordner(name) {
+  const pfad = join(wurzel, name)
+  if (!existsSync(pfad)) return []
+  return readdirSync(pfad).filter(d => d.endsWith('.md')).map(datei => {
+    const m = readFileSync(join(pfad, datei), 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/)
+    if (!m) throw new Error(`${name}/${datei}: Der Kopf zwischen den --- Zeilen fehlt.`)
+    return { id: datei.slice(0, -3), datei: `${name}/${datei}`, ...parse(m[1]), text: m[2].trim() }
+  })
+}
+
+export function lade() {
+  const yml = d => parse(readFileSync(join(wurzel, d), 'utf8'))
+  const nachZeit = (a, b) => a.sortierung - b.sortierung
+  const daten = {
+    ereignisse: ordner('ereignisse').sort(nachZeit),
+    momente: ordner('momente').sort(nachZeit),
+    hoefe: ordner('hoefe'),
+    familien: ordner('familien'),
+    orte: yml('orte.yml'),
+    quellen: yml('quellen.yml'),
+    seite: yml('seite.yml'),
+  }
+  const fehler = []
+  const kuerzel = new Set(daten.quellen.ausgewertet.map(q => q.id))
+  const pruefeQuellen = (wo, liste) => {
+    if (!liste?.length) fehler.push(`${wo}: keine Quelle angegeben.`)
+    for (const q of liste ?? []) if (!kuerzel.has(q)) fehler.push(`${wo}: Quelle "${q}" steht nicht in quellen.yml.`)
+  }
+  for (const e of [...daten.ereignisse, ...daten.hoefe, ...daten.familien]) {
+    pruefeQuellen(e.datei, e.quellen)
+    if (!STATUS.includes(e.status)) fehler.push(`${e.datei}: status muss ${STATUS.join(', ')} sein.`)
+  }
+  for (const e of daten.ereignisse) {
+    if (!THEMEN.includes(e.thema)) fehler.push(`${e.datei}: thema muss ${THEMEN.join(', ')} sein.`)
+  }
+  for (const e of [...daten.ereignisse, ...daten.momente]) {
+    if (typeof e.sortierung !== 'number') fehler.push(`${e.datei}: sortierung muss eine Zahl sein.`)
+    if (!e.titel || !e.zeit || !e.text) fehler.push(`${e.datei}: titel, zeit oder Text fehlt.`)
+  }
+  for (const m of daten.momente) {
+    if (m.einwilligung !== 'ja' && m.einwilligung !== true) fehler.push(`${m.datei}: ohne schriftliche Einwilligung nicht veröffentlichen.`)
+  }
+  pruefeQuellen('orte.yml', daten.orte.quellen)
+  for (const o of daten.orte.orte) if (o.quellen) pruefeQuellen(`orte.yml (${o.name})`, o.quellen)
+  return { daten, fehler }
+}

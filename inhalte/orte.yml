@@ -1,0 +1,13 @@
+# Die zehn Orte der Gemeinde Obertraubenbach bis Ende 1971
+quellen: [genwiki, wp-obertraubenbach]
+orte:
+  - { name: Obertraubenbach, text: "Namensgeber der Gemeinde, 1306 zuerst genannt." }
+  - { name: Nanzing, text: "Lange Sitz der Gemeinde. Das Regensburger Reichsstift Obermünster hatte hier eine Propstei und viel Grundbesitz.", quellen: [wp-obertraubenbach, hdbg] }
+  - { name: Hötzing, text: "Gut und Schloss, seit 1946 bei Obertraubenbach.", quellen: [wp-hoetzing] }
+  - { name: Haid am Bühl, text: "Seit 1946 bei Obertraubenbach." }
+  - { name: Kernmühle, text: "Seit 1946 bei Obertraubenbach." }
+  - { name: Achterlingshof }
+  - { name: Blendlseigen }
+  - { name: Greinerhäusl }
+  - { name: Hartlsölden }
+  - { name: Wulting }

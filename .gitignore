@@ -1,0 +1,4 @@
+node_modules
+dist
+# Ungeprüftes und Persönliches gehört nie ins öffentliche Repo
+/privat/

@@ -1,0 +1,64 @@
+:root{color-scheme:light dark;
+--grund:light-dark(#fff,#10191d);--tinte:light-dark(#17262b,#e9efee);--leise:light-dark(#4d5f65,#a3b4b8);--linie:light-dark(#cfd9db,#2c3d43);
+--korn:light-dark(#f2c230,#16303c);--korntext:light-dark(#17262b,#f6d873);--wasser:light-dark(#1d6584,#1a5670);--link:light-dark(#14536e,#8fcbe3);--ziegel:light-dark(#a93a22,#f0957c);
+--berg1:light-dark(#dca51f,#1d3c49);--berg2:light-dark(#b98a1c,#234653);--feld:light-dark(#e5b32a,#2b4d54);--furche:light-dark(#cb9718,#365d64);--wand:light-dark(#fff,#c9d3cf);--dach:light-dark(#a93a22,#6e2c20);--fenster:light-dark(#17262b,#f6d873);--baum:light-dark(#3e5f33,#15291f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--grund);color:var(--tinte);font:17px/1.55 'Source Sans 3 Variable','Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Grenze,Georgia,serif;font-weight:600;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,44px)}h3{font-size:26px}
+p{margin:.5em 0 0;max-width:66ch}a{color:var(--link);text-underline-offset:3px}
+em{font-family:Grenze,Georgia,serif;font-size:1.15em;font-weight:500}
+:focus-visible{outline:3px solid var(--ziegel);outline-offset:2px}
+ul,ol,dl,dd{margin:0;padding:0;list-style:none}
+.innen{max-width:1240px;margin:auto;padding:0 clamp(16px,4vw,48px)}
+.leise{color:var(--leise)}.gross{font:500 clamp(24px,3.2vw,32px)/1.2 Grenze,Georgia,serif}
+header{background:var(--korn);color:var(--korntext);overflow:hidden}
+.titel{position:relative;max-width:1240px;margin:auto;padding:clamp(28px,5vw,56px) clamp(16px,4vw,48px) 0}
+h1{font-size:clamp(38px,6.4vw,72px);max-width:15ch}.titel p{font-size:19px;max-width:44ch}
+.landschaft{display:block;width:100%;height:clamp(230px,34vw,440px);margin-top:-8px}
+@media(min-width:900px){.landschaft{margin-top:-40px}}
+.berg1{fill:var(--berg1)}.berg2{fill:var(--berg2)}.feld{fill:var(--feld)}.furche{fill:none;stroke:var(--furche);stroke-width:5}.bach{fill:var(--wasser)}.wand{fill:var(--wand)}.dach{fill:var(--dach)}.fenster{fill:var(--fenster)}.baum{fill:var(--baum)}.stamm{fill:#4a3524}
+nav{background:var(--wasser);position:sticky;top:0;z-index:2}
+nav div{max-width:1240px;margin:auto;padding:0 clamp(4px,3vw,36px);display:flex;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding:12px;min-height:48px;border-bottom:4px solid transparent}
+nav a:hover{text-decoration:underline}nav a[aria-current]{border-color:#f2c230}
+main{padding:clamp(36px,6vw,72px) 0}
+.kopf{margin-bottom:36px}
+.werkzeug{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+input{font:inherit;color:inherit;background:var(--grund);border:2px solid var(--tinte);padding:8px 12px;min-height:44px;width:280px;max-width:100%}
+.filter{display:flex;flex-wrap:wrap;gap:4px}
+button{font:inherit;font-weight:600;color:inherit;background:none;border:0;border-bottom:3px solid var(--linie);padding:8px 12px;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--ziegel);color:var(--ziegel)}
+.zeitstrahl li{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:0 56px;position:relative;padding-bottom:44px;scroll-margin-top:80px}
+.zeitstrahl li::before{content:'';position:absolute;left:252px;top:10px;bottom:-10px;width:8px;background:var(--wasser)}
+.zeitstrahl li:last-child::before{bottom:20px}
+.zeitstrahl li::after{content:'';position:absolute;left:246px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--grund);border:5px solid var(--wasser)}
+.zeit{font:600 36px/1 Grenze,Georgia,serif;text-align:right;color:var(--ziegel)}
+.fuss{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;margin-top:8px;font-size:15px}.fuss p{margin:0}
+.belege{font-size:15px;color:var(--leise)}
+.offen{border-top:1px solid var(--linie);padding-top:8px;margin-top:12px;font-size:16px}
+.status{font-weight:700;font-size:15px}.status::before{content:'';display:inline-block;width:11px;height:11px;margin-right:6px;border:2px solid currentColor;border-radius:50%}
+.belegt::before{background:currentColor}.überliefert::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}.ungeklärt{color:var(--ziegel)}
+.zwei,.hof{display:grid;gap:32px 64px}
+@media(min-width:900px){.zwei{grid-template-columns:1fr 1fr}.hof{grid-template-columns:5fr 7fr}}
+.fragen li{padding:12px 0;border-bottom:1px solid var(--linie)}
+.orte{columns:2;column-gap:64px;margin-bottom:12px}.orte div{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--linie)}
+.orte dt{font:600 26px/1.1 Grenze,Georgia,serif}
+.hof{margin-top:72px;scroll-margin-top:80px}
+.besitzer li{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:16px;padding:8px 0;border-bottom:1px solid var(--linie)}
+.familie{margin-bottom:64px}.linie{margin-top:24px;max-width:640px}
+.linie li{border:2px solid var(--tinte);padding:14px 18px;margin-bottom:34px;position:relative}
+.linie li:nth-child(2){margin-left:clamp(12px,5vw,56px)}.linie li:nth-child(n+3){margin-left:clamp(24px,10vw,112px)}
+.linie li:not(:last-child)::after{content:'';position:absolute;left:clamp(30px,8vw,90px);top:100%;height:36px;width:6px;background:var(--wasser)}
+.linie strong{font:600 24px/1.1 Grenze,Georgia,serif;display:block}.linie span{display:block}
+.legende{display:grid;gap:8px;margin-bottom:40px}.legende div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px}
+.quellen{margin:0 0 64px}h2+.quellen{margin-top:20px}
+.quellen li{padding:14px 0;border-bottom:1px solid var(--linie);scroll-margin-top:80px}.quellen a,.quellen strong{font-weight:600;font-size:18px}.quellen span{display:block;color:var(--leise)}
+li:target{background:light-dark(#fdf3cf,#1c323b);box-shadow:0 0 0 12px light-dark(#fdf3cf,#1c323b)}
+footer{background:var(--korn);color:var(--korntext);padding:32px 0;font-size:16px}
+@media(max-width:700px){
+nav{position:static}.orte{columns:1}
+.zeitstrahl li{display:block;padding-left:36px}.zeitstrahl li::before{left:6px}.zeitstrahl li::after{left:0}.zeit{text-align:left;font-size:32px;margin-bottom:6px}
+.besitzer li{grid-template-columns:minmax(0,9em) minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

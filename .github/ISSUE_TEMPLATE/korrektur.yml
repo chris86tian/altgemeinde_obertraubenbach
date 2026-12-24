@@ -1,0 +1,16 @@
+name: Fehler oder Quelle melden
+description: Etwas stimmt nicht, oder Sie kennen einen besseren Beleg.
+body:
+  - type: markdown
+    attributes: { value: "Diese Meldung ist öffentlich. Bitte keine Angaben über lebende Personen eintragen." }
+  - type: input
+    id: eintrag
+    attributes: { label: Um welchen Eintrag geht es? }
+    validations: { required: true }
+  - type: textarea
+    id: inhalt
+    attributes: { label: Was stimmt nicht, oder was fehlt? }
+    validations: { required: true }
+  - type: input
+    id: quelle
+    attributes: { label: Quelle, description: "Buch mit Seite, Archivsignatur oder Link" }

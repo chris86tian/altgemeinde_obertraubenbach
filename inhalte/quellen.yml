@@ -1,0 +1,91 @@
+# Ausgewertete Quellen. Das Kürzel (id) wird in den Einträgen unter quellen: genannt.
+ausgewertet:
+  - id: wp-obertraubenbach
+    titel: "Wikipedia: Obertraubenbach"
+    art: Lexikon
+    link: "https://de.wikipedia.org/wiki/Obertraubenbach"
+    abgerufen: "24.12.2026"
+    hinweis: "Guter Einstieg, ersetzt aber nicht die Urkunden dahinter. Als Suchauszug gelesen."
+  - id: wp-hoetzing
+    titel: "Wikipedia: Schloss Hötzing"
+    art: Lexikon
+    link: "https://de.wikipedia.org/wiki/Schloss_H%C3%B6tzing"
+    abgerufen: "24.12.2026"
+    hinweis: "Stützt sich unter anderem auf Bernhard Ernst, Burgenbau in der südöstlichen Oberpfalz (2001), S. 134 bis 136."
+  - id: wp-schorndorf
+    titel: "Wikipedia: Schorndorf (Oberpfalz)"
+    art: Lexikon
+    link: "https://de.wikipedia.org/wiki/Schorndorf_(Oberpfalz)"
+    abgerufen: "24.12.2026"
+    hinweis: "Als Suchauszug gelesen."
+  - id: genwiki
+    titel: "GenWiki: Schorndorf (Oberpfalz)"
+    art: Lexikon
+    link: "https://wiki-alt.genealogy.net/Schorndorf_(Oberpfalz)"
+    abgerufen: "24.12.2026"
+    hinweis: "Ortsteile der früheren Gemeinden. Als Suchauszug gelesen."
+  - id: meyers
+    titel: "Meyers Orts- und Verkehrslexikon, Bd. 2, S. 392"
+    art: Nachschlagewerk
+    link: "https://www.meyersgaz.org/place/20392067"
+    abgerufen: "24.12.2026"
+    hinweis: "Ausgabe um 1912, über Meyers Gazetteer gelesen."
+  - id: denkmalliste
+    titel: "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Schorndorf"
+    art: Amtlich
+    link: "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_372158.pdf"
+    abgerufen: "24.12.2026"
+    hinweis: "Stand 9. September 2026, Akte D-3-72-158-9."
+  - id: hdbg
+    titel: "Haus der Bayerischen Geschichte: Gemeinde Schorndorf"
+    art: Amtlich
+    link: "https://hdbg.eu/gemeinden/index.php/detail?rschl=09372158"
+    abgerufen: "24.12.2026"
+    hinweis: "Wappen und Gemeindegeschichte."
+  - id: gemeinde-geschichte
+    titel: "Gemeinde Schorndorf: Geschichte"
+    art: Amtlich
+    link: "https://www.gemeinde-schorndorf.de/unsere-gemeinde/geschichte"
+    abgerufen: "24.12.2026"
+  - id: gemeinde-ffw
+    titel: "Gemeinde Schorndorf: Freiwillige Feuerwehren"
+    art: Amtlich
+    link: "https://www.gemeinde-schorndorf.de/unsere-gemeinde/freiwillige-feuerwehr"
+    abgerufen: "24.12.2026"
+  - id: gemeinde-hoetzing
+    titel: "Gemeinde Schorndorf: Gut Hötzing"
+    art: Amtlich
+    link: "https://www.gemeinde-schorndorf.de/freizeit-tourismus/kultur/gut-hoetzing"
+    abgerufen: "24.12.2026"
+  - id: landkreis-feste
+    titel: "Landkreis Cham: Vereinsfeste der letzten Jahre"
+    art: Amtlich
+    link: "https://www.landkreis-cham.de/gesundheit-soziales/vereine/vereinsfeste-der-letzten-jahre-historie/"
+    abgerufen: "24.12.2026"
+  - id: gut-hoetzing
+    titel: "Gut Hötzing: Geschichte"
+    art: Website
+    link: "https://www.gut-hoetzing.de/geschichte.html"
+    abgerufen: "24.12.2026"
+    hinweis: "Eigene Darstellung des Guts."
+  - id: alleburgen
+    titel: "alleburgen.de: Schloss Hötzing"
+    art: Website
+    link: "https://www.alleburgen.de/bd.php?id=6124"
+    abgerufen: "24.12.2026"
+    hinweis: "Private Burgendatenbank. Als Suchauszug gelesen."
+
+# Noch nicht eingesehen, aber vielversprechend
+offen:
+  - titel: "Max Piendl: Das Landgericht Cham (Historischer Atlas von Bayern, Altbayern, Heft 8), München 1955"
+    warum: "Höfe und Grundherren, wichtig für Nanzing und Obermünster."
+  - titel: "Wolfgang Janka: Traubenbach - Trübenbach, in: Beiträge zur Geschichte im Landkreis Cham 24 (2007), S. 7 bis 20"
+    warum: "Klärt den Ortsnamen und vermutlich die Urkunde von 1306."
+  - titel: "Willibald Schmidt, Johann Brunner: Die Ortsnamen des Bezirksamtes Cham, in: Verhandlungen des Historischen Vereins für Oberpfalz und Regensburg 79 (1929), S. 65 bis 98"
+    warum: "Ältere Namensformen der Ortsteile."
+  - titel: "Kirchenbücher im Bischöflichen Zentralarchiv Regensburg"
+    warum: "Taufen, Ehen, Sterbefälle: die Grundlage für Familienlinien. Die zuständige Pfarrei ist noch zu klären."
+  - titel: "Kataster und Grundsteuerakten im Staatsarchiv Amberg"
+    warum: "Hausnamen und Besitzerfolgen ab dem 19. Jahrhundert."
+  - titel: "Protokollbücher und Festschriften der Vereine"
+    warum: "Gründungsjahr der Feuerwehr, Feste, Namen."
