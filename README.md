@@ -20,7 +20,7 @@ Einzelne Personen kommen als eine Zeile in `inhalte/namen.yml`.
 
 ## Vor der Veröffentlichung
 
-- [ ] Kontakt und Impressum in `inhalte/seite.yml` eintragen
+- [ ] E-Mail-Adresse und Anschrift fürs Impressum in `inhalte/seite.yml` eintragen
 - [ ] Lizenz festlegen
 - [ ] In den Repo-Einstellungen unter Pages "GitHub Actions" als Quelle wählen
 - [ ] In `.github/workflows/seite.yml` die Zeile mit `push` einkommentieren

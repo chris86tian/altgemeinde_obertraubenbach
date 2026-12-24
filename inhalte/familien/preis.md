@@ -1,0 +1,16 @@
+---
+name: Preis in Obertraubenbach
+status: überliefert
+quellen: [stammlinien-preis]
+offen: "Gehört Jakob Preiß, der 1843 sein Gut in Obertraubenbach zerschlug, zu dieser Familie?"
+linie:
+  - { person: "Georg Preis", partner: "Margaretha", heirat: 1670, notiz: "Bauer in Wulfing" }
+  - { person: "Wolfgang Preis", partner: "Magdalena Schmid aus Wetterfeld", heirat: 1707, notiz: "Bauer in Wulfing" }
+  - { person: "Andreas Preis", partner: "Anna Urban aus Obertraubenbach", heirat: 1740, notiz: "Bauer in Obertraubenbach" }
+  - { person: "Sebastian Preis", partner: "Margaretha Resch aus Obertraubenbach", heirat: 1766, notiz: "Bauer in Obertraubenbach" }
+  - { person: "Adam Preis", partner: "Anna Maria Steinkirchner, wohl aus Schorndorfsried", heirat: 1799, notiz: "Bauer in Obertraubenbach" }
+  - { person: "Adam Preis", partner: "Walburga Jobst aus Oberdorf", heirat: 1836, notiz: "Bauer in Obertraubenbach" }
+  - { person: "Paul Preis", partner: "Theres Aschenbrenner aus Pösing", heirat: 1869, notiz: "Bauer in Obertraubenbach" }
+  - { person: "Alois Preis", partner: "Katharina Pfeilschifter aus Rackelsdorf", heirat: 1910, notiz: "Bauer in Obertraubenbach" }
+---
+Sechs Generationen Bauern in Obertraubenbach, von 1740 bis ins 20. Jahrhundert. Die Familie kam aus Wulfing. Ein jüngerer Zweig ging 1815 mit Friedrich Preis nach Oberkreith, ein anderer stellte die Wirte in Untertraubenbach.

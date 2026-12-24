@@ -1,3 +1,5 @@
-# Allgemeine Angaben. Platzhalter in eckigen Klammern bitte ersetzen.
-kontakt: "[PLATZHALTER: E-Mail-Adresse für Beiträge]"
-impressum: "[PLATZHALTER: Name und Anschrift für das Impressum]"
+# Allgemeine Angaben. Was in eckigen Klammern steht, bitte vor der Veröffentlichung ersetzen.
+kontakt_name: "Christian Götz"
+kontakt_email: ""   # sobald eingetragen, erscheint sie unter Mitmachen
+impressum: "Christian Götz, [PLATZHALTER: Anschrift und E-Mail]"
+meldung: "https://github.com/chris86tian/altgemeinde_obertraubenbach/issues/new/choose"

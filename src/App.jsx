@@ -97,7 +97,7 @@ const Hoefe = () => (
     <Belege ids={[...new Set([...orte.quellen, ...orte.orte.flatMap(o => o.quellen ?? [])])]} />
     {hoefe.map(h => (
       <article key={h.id} id={`h-${h.id}`} className="hof">
-        <div><h2>{h.name}: wer dort das Sagen hatte</h2><Text>{h.text}</Text><Offen>{h.offen}</Offen>
+        <div><h2>{h.name}</h2><Text>{h.text}</Text><Offen>{h.offen}</Offen>
           <div className="fuss"><Status wert={h.status} /><Belege ids={h.quellen} /></div></div>
         <ol className="besitzer">{h.besitzer.map((b, i) => <li key={i}><span>{b.zeit}</span><strong>{b.name}</strong></li>)}</ol>
       </article>
@@ -115,7 +115,7 @@ function Register() {
     .sort(([a], [b]) => a.localeCompare(b, 'de'))
   return (
     <section className="register">
-      <div className="kopf"><h2>Wer hier lebte</h2><p>{namen.personen.length} Menschen aus Archivverzeichnissen und Ahnenlisten.</p>
+      <div className="kopf"><h2>Wer hier lebte</h2><p>{namen.personen.length} Menschen aus Archivverzeichnissen, Ahnenlisten und Familienchroniken.</p>
         <div className="werkzeug">
           <input id="namensuche" type="search" placeholder="Familienname suchen" aria-label="Personen durchsuchen" value={suche} onChange={e => setSuche(e.target.value)} />
           <div className="filter" role="group" aria-label="Nach Ort filtern">
@@ -153,7 +153,7 @@ const Familien = () => (
         <div className="fuss"><Status wert={f.status} /><Belege ids={f.quellen} /></div>
       </article>
     ))}
-    <p className="gross">Für die Bauernfamilien fehlen noch die Verbindungen zwischen den Generationen. Dafür brauchen wir die Kirchenbücher und Ihre Stammbäume.</p>
+    <p className="gross">Hat Ihre Familie auch eine Chronik oder einen Stammbaum? Dann fehlt sie hier noch.</p>
   </section>
 )
 
@@ -165,8 +165,8 @@ const Quellen = () => (
       const n = ereignisse.filter(e => e.quellen.includes(q.id)).length
       const pers = namen.personen.filter(p => p.quelle === q.id).length
       return (
-        <li key={q.id} id={`q-${q.id}`}><a href={q.link}>{q.titel}</a>
-          <span>{q.art}, abgerufen am {q.abgerufen}{n > 0 && `, genannt bei ${n} ${n === 1 ? 'Ereignis' : 'Ereignissen'}`}{pers > 0 && `, genannt bei ${pers} ${pers === 1 ? 'Person' : 'Personen'}`}</span>{q.hinweis && <span>{q.hinweis}</span>}</li>
+        <li key={q.id} id={`q-${q.id}`}>{q.link ? <a href={q.link}>{q.titel}</a> : <strong>{q.titel}</strong>}
+          <span>{q.art}{q.abgerufen && `, abgerufen am ${q.abgerufen}`}{n > 0 && `, genannt bei ${n} ${n === 1 ? 'Ereignis' : 'Ereignissen'}`}{pers > 0 && `, genannt bei ${pers} ${pers === 1 ? 'Person' : 'Personen'}`}</span>{q.hinweis && <span>{q.hinweis}</span>}</li>
       )
     })}</ul>
     <h2>Als Nächstes nachschlagen</h2>
@@ -180,7 +180,8 @@ const Mitmachen = () => (
     <div className="zwei">
       <div>
         <p className="gross">Alte Fotos, Übergabeverträge, Vereinsbücher, Sterbebilder oder einfach eine Erinnerung: Alles hilft.</p>
-        <p>Schreiben Sie an <strong>{seite.kontakt}</strong>. Sie bekommen den Eintrag zu sehen, bevor er erscheint.</p>
+        <p>Ansprechpartner ist <strong>{seite.kontakt_name}</strong>{seite.kontakt_email && <>, <a href={`mailto:${seite.kontakt_email}`}>{seite.kontakt_email}</a></>}. Sie bekommen den Eintrag zu sehen, bevor er erscheint.</p>
+        <p>Einen Fehler oder eine bessere Quelle können Sie auch <a href={seite.meldung}>öffentlich auf GitHub melden</a>, bitte ohne Angaben über Lebende.</p>
       </div>
       <div><h3>Darauf achten wir</h3><ul className="fragen">
         <li>Über lebende Menschen steht hier nichts ohne deren schriftliche Einwilligung.</li>

@@ -1,6 +1,6 @@
-# Personen aus Archivverzeichnissen und Ahnenlisten.
+# Personen aus Archivverzeichnissen, Ahnenlisten und Familienchroniken.
 # Nur Verstorbene außerhalb der Sperrfristen. Felder ohne Angabe weglassen.
-hinweis: "Wo kein Jahr steht, stammt die Akte aus der Zeit des alten Landgerichts Cham, also zwischen 1802 und 1862. Gelesen haben wir bisher nur die Titel im Archivverzeichnis, nicht die Akten selbst."
+hinweis: "Akten ohne Jahr aus dem Archivverzeichnis stammen aus der Zeit des alten Landgerichts Cham, also zwischen 1802 und 1862. Von diesen Akten kennen wir bisher nur die Titel."
 personen:
   - { name: "Aumaier", vorname: "Georg", ort: "Nanzing", stand: "Bauernsohn", was: "Heirat", quelle: "gda-heirat", hinweis: "Vielleicht derselbe wie Georg Aumer." }
   - { name: "Aumer", vorname: "Georg", ort: "Nanzing", was: "will Grund von seinem Hof abtrennen", quelle: "gda-hoefe" }
@@ -16,7 +16,7 @@ personen:
   - { name: "Brunner", vorname: "Joseph", ort: "Nanzing", stand: "Bauernsohn", was: "Heirat", quelle: "gda-heirat" }
   - { name: "Ellmann", vorname: "Joseph", ort: "Wulting", stand: "Schuhmacher", was: "Heirat, kommt aus Cham", quelle: "gda-heirat" }
   - { name: "Further", vorname: "Georg", ort: "Obertraubenbach", stand: "Webergeselle", was: "Heirat, kommt aus Roding", quelle: "gda-heirat" }
-  - { name: "Götz", vorname: "Michael", ort: "Wulting", stand: "Häusler, verwitwet", was: "zweite Heirat", quelle: "gda-heirat" }
+  - { name: "Götz", vorname: "Michael", ort: "Wulting", stand: "Häusler, verwitwet", was: "Wiederheirat", quelle: "gda-heirat", hinweis: "Sehr wahrscheinlich Michael Götz (1801 bis 1872), siehe Familienlinien." }
   - { name: "Hartl", vorname: "Johann", ort: "Wulting", stand: "Hirte", was: "Heirat, kommt aus Untertraubenbach", quelle: "gda-heirat" }
   - { name: "Heß", vorname: "Jakob", ort: "Obertraubenbach", stand: "Inwohnerssohn", was: "Heirat, kommt aus Pösing", quelle: "gda-heirat" }
   - { name: "Heuberger", vorname: "Georg", ort: "Obertraubenbach", stand: "Halbbauernsohn", was: "Heirat", quelle: "gda-heirat" }
@@ -42,3 +42,14 @@ personen:
   - { name: "Schwarzfischer", vorname: "Anna Elisabeth", ort: "Wulting", was: "geboren 1817 in Dicherling, stirbt in Wulting", jahr: "1817", quelle: "haber" }
   - { name: "Urban", vorname: "Sophia", ort: "Obertraubenbach", stand: "Bauerswitwe", was: "führt eine Sache vor dem Pfleggericht Cham", quelle: "gda-pfleg", hinweis: "Vor 1803. Worum es ging, müsste man im Akt nachlesen." }
   - { name: "Urban", vorname: "Anna Maria", ort: "Obertraubenbach", was: "heiratet Andrä Gallrapp nach Hainsbach", quelle: "gda-urban" }
+  - { name: "Brunner", vorname: "Katharina", ort: "Nanzing", was: "heiratet Johann Preis, Wirt in Untertraubenbach", jahr: "1772", quelle: "stammlinien-preis" }
+  - { name: "Hölzl", vorname: "Anna-Maria", ort: "Obertraubenbach", was: "heiratet Franz Xaver Götz und bringt das Anwesen mit", jahr: "1879", quelle: "chronik-goetz", hinweis: "Sie lebte von 1856 bis 1938." }
+  - { name: "Nerf", vorname: "Alois", ort: "Nanzing", stand: "Soldat", was: "gefallen im Ersten Weltkrieg", jahr: "1915", quelle: "verlustlisten" }
+  - { name: "Nerf", vorname: "Johann", ort: "Nanzing", stand: "Soldat", was: "gefallen im Ersten Weltkrieg", jahr: "1915", quelle: "verlustlisten" }
+  - { name: "Nerf", vorname: "Josef", ort: "Nanzing", was: "heiratet Therese Götz aus Obertraubenbach", jahr: "1909", quelle: "chronik-goetz" }
+  - { name: "Pindl", vorname: "Martin", ort: "Wulting", was: "verkauft das Hirtenhaus", jahr: "1831", quelle: "chronik-goetz" }
+  - { name: "Resch", vorname: "Margaretha", ort: "Obertraubenbach", was: "heiratet den Bauern Sebastian Preis", jahr: "1766", quelle: "stammlinien-preis" }
+  - { name: "Urban", vorname: "Anna", ort: "Obertraubenbach", was: "heiratet den Bauern Andreas Preis", jahr: "1740", quelle: "stammlinien-preis" }
+  - { name: "Urban", vorname: "Barbara", ort: "Obertraubenbach", was: "verheiratet mit Andre Jobst in Ried am Pfahl", jahr: "vor 1791", quelle: "chronik-goetz" }
+  - { name: "Wanninger", vorname: "Michael", ort: "Haid am Bühl", stand: "Söldner", was: "Vater von Anna-Maria, stammt aus Untertraubenbach", quelle: "chronik-goetz" }
+  - { name: "Wanninger", vorname: "Anna-Maria", ort: "Haid am Bühl", was: "heiratet Michael Götz nach Wulting", jahr: "1831", quelle: "chronik-goetz" }

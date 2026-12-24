@@ -122,6 +122,37 @@ ausgewertet:
     link: "https://forum.ahnenforschung.net/forum/foren-f-r-bundesl-nder-der-bundesrepublik-deutschland/bayern-genealogie/12239-bayerische-ahnen-und-deren-orte-landkreis-cham"
     abgerufen: "24.12.2026"
     hinweis: "Forenbeitrag ohne Beleg."
+  - id: chronik-goetz
+    titel: "Chronik der Familie Götz"
+    art: Familienbesitz
+    hinweis: "Ungedruckt. Wegen der Angaben über Lebende nicht einsehbar, Auskunft auf Anfrage."
+  - id: stammlinien-preis
+    titel: "Stammlinien der Familie Preis"
+    art: Familienbesitz
+    hinweis: "Maschinengeschriebenes Blatt mit Heiratsdaten. An den Kirchenbüchern noch nicht geprüft."
+  - id: kirchenbuch-goetz
+    titel: "Kirchenbuchauszüge zum Namen Götz, Pfarreien Roding, Untertraubenbach, Schorndorf und Cham"
+    art: Familienbesitz
+    hinweis: "Abschriften, Originale noch nicht verglichen."
+  - id: stammrolle
+    titel: "Kriegsstammrolle 1. Weltkrieg, Eintrag Franz Götz"
+    art: Archivalie
+    hinweis: "Abbildungen im Familienbesitz."
+  - id: denkmal-utb
+    titel: "Denkmalprojekt: Kriegerdenkmal Untertraubenbach"
+    art: Website
+    link: "http://www.denkmalprojekt.org/2009/cham-untertraubenbach_wk1u2_bay.htm"
+    hinweis: "Übernommen aus der Familienforschung Götz."
+  - id: verlustliste-rir6
+    titel: "Denkmalprojekt: Verlustliste des Reserve-Infanterie-Regiments 6"
+    art: Website
+    link: "http://www.denkmalprojekt.org/2026/vl_kb-6-rir_wk1.html"
+    hinweis: "Übernommen aus der Familienforschung Götz."
+  - id: verlustlisten
+    titel: "CompGen: Verlustlisten 1. Weltkrieg"
+    art: Datenbank
+    link: "https://des.genealogy.net/eingabe-verlustlisten/search"
+    hinweis: "Übernommen aus der Familienforschung Götz."
 
 # Noch nicht eingesehen, aber vielversprechend
 offen:
@@ -131,8 +162,8 @@ offen:
     warum: "Klärt den Ortsnamen und vermutlich die Urkunde von 1306."
   - titel: "Willibald Schmidt, Johann Brunner: Die Ortsnamen des Bezirksamtes Cham, in: Verhandlungen des Historischen Vereins für Oberpfalz und Regensburg 79 (1929), S. 65 bis 98"
     warum: "Ältere Namensformen der Ortsteile."
-  - titel: "Kirchenbücher im Bischöflichen Zentralarchiv Regensburg"
-    warum: "Taufen, Ehen, Sterbefälle: die Grundlage für Familienlinien. Die zuständige Pfarrei ist noch zu klären."
+  - titel: "Kirchenbücher der Pfarreien Roding, Schorndorf und Untertraubenbach"
+    warum: "Teils auf Matricula online. Heiraten und Taufen aus Obertraubenbach stehen im 18. und 19. Jahrhundert in Roding, aus Wulting in Schorndorf, ab etwa 1891 in Untertraubenbach."
   - titel: "Akten des Landgerichts Cham und Kataster im Staatsarchiv Amberg"
     warum: "Eltern, Hof und Vermögen der Personen im Namensregister, dazu Hausnamen und Besitzerfolgen."
   - titel: "Protokollbücher und Festschriften der Vereine"
