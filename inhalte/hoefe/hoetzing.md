@@ -2,7 +2,7 @@
 name: Gut Hötzing
 ort: Hötzing
 status: überliefert
-quellen: [wp-hoetzing, gut-hoetzing, denkmalliste, gda-pfleg]
+quellen: [wp-hoetzing, gut-hoetzing, denkmalliste, gda-pfleg, gda-truemmer-hoetzing]
 offen: "Zwischen 1447 und 1460 sowie zwischen Waltendorf und 1750 fehlen Jahreszahlen, ebenso die Besitzer zwischen der Familie Sauer und 2008. Das 14. Jahrhundert ist nur grob gesichert."
 besitzer:
   - { zeit: "13. Jh. bis vor 1338", name: "Hetzinger" }
@@ -16,7 +16,7 @@ besitzer:
   - { zeit: "ab 1630", name: "Hans Waltendorf" }
   - { zeit: "ohne Jahr", name: "Eyrl, danach Köck (auch Keckh, 1709 genannt)" }
   - { zeit: "ab 1750", name: "Josef Alois Freiherr von Asch" }
-  - { zeit: "ab 1781", name: "Graf Maximilian von Daun" }
+  - { zeit: "ab 1781", name: "Graf Maximilian von Daun, Gut 1807 bis 1809 aufgeteilt" }
   - { zeit: "ab 1812", name: "Gräfin Anna von Taufkirchen" }
   - { zeit: "nach 1812", name: "von Schacky" }
   - { zeit: "1830 bis 1881", name: "von Reitzenstein" }

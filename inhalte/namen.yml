@@ -10,7 +10,7 @@ personen:
   - { name: "Bauer", vorname: "Pongratz", ort: "Nanzing", stand: "Bauernsohn", was: "Heirat", quelle: "gda-heirat" }
   - { name: "Bauer", vorname: "Johann", ort: "Nanzing", stand: "Hofbesitzerssohn", was: "Heirat", quelle: "gda-heirat" }
   - { name: "Bauer", vorname: "Joseph", ort: "Obertraubenbach", stand: "Bauer, verwitwet", was: "zweite Heirat", quelle: "gda-heirat" }
-  - { name: "Berg", vorname: "Ferdinand", ort: "Obertraubenbach", was: "trennt Grund von seinem Hof ab", quelle: "gda-hoefe" }
+  - { name: "Berg", vorname: "Ferdinand", ort: "Obertraubenbach", stand: "Bauernsohn", was: "stammt vom Thannhof, heiratet nach Obertraubenbach und trennt Grund von seinem Hof ab", quelle: "gda-hoefe" }
   - { name: "Bremm", vorname: "Johann", ort: "Nanzing", was: "Hof wird aufgeteilt", quelle: "gda-hoefe" }
   - { name: "Brunner", vorname: "Michael", ort: "Nanzing", stand: "Bauer, verwitwet", was: "zweite Heirat", quelle: "gda-heirat" }
   - { name: "Brunner", vorname: "Joseph", ort: "Nanzing", stand: "Bauernsohn", was: "Heirat", quelle: "gda-heirat" }
@@ -27,20 +27,20 @@ personen:
   - { name: "Höpfl", vorname: "Johann", ort: "Nanzing", stand: "Bauernsohn", was: "Heirat", jahr: "1848", quelle: "gda-heirat", signatur: "Landgericht ä.O. Cham 2155" }
   - { name: "Höpfl", vorname: "Michael", ort: "Obertraubenbach", stand: "Bauernsohn", was: "Heirat, kommt aus Nanzing", quelle: "gda-heirat" }
   - { name: "Hornauer", vorname: "Joseph", ort: "Nanzing", stand: "Halbbauernsohn", was: "Heirat", quelle: "gda-heirat" }
-  - { name: "Hornauer", vorname: "Johann", ort: "Obertraubenbach", stand: "Söldner", was: "Heirat", quelle: "gda-heirat" }
+  - { name: "Hornauer", vorname: "Johann", ort: "Obertraubenbach", stand: "Söldner", was: "Heirat", jahr: "1859", quelle: "gda-heirat" }
   - { name: "Lankes", vorname: "Adam", ort: "Obertraubenbach", stand: "Halbbauer", was: "verheiratet mit Anna Althammer aus Schorndorf, eine Tochter heiratet 1842", jahr: "vor 1842", quelle: "forum-cham" }
   - { name: "Lankes", vorname: "Wolfgang", ort: "Obertraubenbach", stand: "Inwohner", was: "Heirat, kommt aus Eichberg", quelle: "gda-heirat" }
   - { name: "Meinzinger", vorname: "Anna Maria", ort: "Nanzing", was: "heiratet in Roding Johann Schwarzfischer vom Eilberg", jahr: "1786", quelle: "haber" }
   - { name: "Piendl", vorname: "Wolfgang", ort: "Nanzing", stand: "Bauer", was: "will Grund von seinem Hof abtrennen", jahr: "1845", quelle: "gda-hoefe", signatur: "Landgericht ä.O. Cham 804" }
   - { name: "Piendl", vorname: "Peter", ort: "Nanzing", stand: "Bauernsohn", was: "Heirat", jahr: "1852", quelle: "gda-heirat" }
-  - { name: "Preiß", vorname: "Jakob", ort: "Obertraubenbach", was: "teilt seinen Hof auf", jahr: "1843", quelle: "gda-hoefe", signatur: "Landgericht ä.O. Cham 802" }
-  - { name: "Ruhland", vorname: "Wolfgang", ort: "Obertraubenbach", stand: "Halbhofbesitzer", was: "Heirat", quelle: "archivportal", signatur: "Landgericht ä.O. Cham 3336" }
+  - { name: "Preiß", vorname: "Jakob", ort: "Obertraubenbach", was: "teilt seinen Hof auf", jahr: "1843", quelle: "gda-hoefe", signatur: "Landgericht ä.O. Cham 802", hinweis: "Vielleicht Jakob, geboren um 1801, siehe Familie Preis." }
+  - { name: "Ruhland", vorname: "Wolfgang", ort: "Obertraubenbach", stand: "Halbhofbesitzer", was: "Heirat", jahr: "1850", quelle: "archivportal", signatur: "Landgericht ä.O. Cham 3336" }
   - { name: "Schambeck", vorname: "Wilhelm", ort: "Obertraubenbach", stand: "Schmiedgeselle", was: "Heirat nach Kemnathen", quelle: "gda-schambeck" }
   - { name: "Schmaderer", vorname: "Johann", ort: "Obertraubenbach", was: "Heirat in Roding", jahr: "1817", quelle: "haber" }
   - { name: "Schnell", vorname: "Pankratz", ort: "Nanzing", was: "heiratet die Witwe Catharina Schierer, geborene Cammermayr, in Wulfing", jahr: "1773", quelle: "haber" }
-  - { name: "Schnell", vorname: "Joseph", ort: "Nanzing", stand: "Halbbauernsohn", was: "Heirat", jahr: "1857", quelle: "gda-heirat" }
+  - { name: "Schnell", vorname: "Joseph", ort: "Nanzing", stand: "Halbbauernsohn", was: "Heirat", quelle: "gda-heirat" }
   - { name: "Schwarzfischer", vorname: "Anna Elisabeth", ort: "Wulting", was: "geboren 1817 in Dicherling, stirbt in Wulting", jahr: "1817", quelle: "haber" }
-  - { name: "Urban", vorname: "Sophia", ort: "Obertraubenbach", stand: "Bauerswitwe", was: "führt eine Sache vor dem Pfleggericht Cham", quelle: "gda-pfleg", hinweis: "Vor 1803. Worum es ging, müsste man im Akt nachlesen." }
+  - { name: "Urban", vorname: "Sophia", ort: "Obertraubenbach", stand: "Bauerswitwe", was: "streitet mit dem Halbbauern Wilhelm Lankes um ein Fahrtrecht", quelle: "gda-pfleg", hinweis: "Vor dem Pfleggericht Cham, also vor 1803." }
   - { name: "Urban", vorname: "Anna Maria", ort: "Obertraubenbach", was: "heiratet Andrä Gallrapp nach Hainsbach", quelle: "gda-urban" }
   - { name: "Brunner", vorname: "Katharina", ort: "Nanzing", was: "heiratet Johann Preis, Wirt in Untertraubenbach", jahr: "1772", quelle: "stammlinien-preis" }
   - { name: "Hölzl", vorname: "Anna-Maria", ort: "Obertraubenbach", was: "heiratet Franz Xaver Götz und bringt das Anwesen mit", jahr: "1879", quelle: "chronik-goetz", hinweis: "Sie lebte von 1856 bis 1938." }
@@ -53,3 +53,9 @@ personen:
   - { name: "Urban", vorname: "Barbara", ort: "Obertraubenbach", was: "verheiratet mit Andre Jobst in Ried am Pfahl", jahr: "vor 1791", quelle: "chronik-goetz" }
   - { name: "Wanninger", vorname: "Michael", ort: "Haid am Bühl", stand: "Söldner", was: "Vater von Anna-Maria, stammt aus Untertraubenbach", quelle: "chronik-goetz" }
   - { name: "Wanninger", vorname: "Anna-Maria", ort: "Haid am Bühl", was: "heiratet Michael Götz nach Wulting", jahr: "1831", quelle: "chronik-goetz" }
+  - { name: "Bauer", vorname: "Andreas", ort: "Obertraubenbach", stand: "Bauernsohn", was: "Heirat", quelle: "gda-heirat" }
+  - { name: "Heß", vorname: "Hermann", ort: "Obertraubenbach", stand: "Gütlerssohn", was: "Heirat", quelle: "gda-heirat" }
+  - { name: "Karl", vorname: "Lorenz", ort: "Nanzing", stand: "Häuslerssohn", was: "Heirat, kommt aus Diebersried", quelle: "gda-heirat" }
+  - { name: "Knott", vorname: "Joseph", ort: "Nanzing", stand: "Söldnerssohn", was: "Heirat, kommt aus Michelsneukirchen", quelle: "gda-heirat" }
+  - { name: "Lankes", vorname: "Wilhelm", ort: "Obertraubenbach", stand: "Halbbauer", was: "streitet mit Sophia Urban um ein Fahrtrecht", quelle: "gda-pfleg", hinweis: "Vor dem Pfleggericht Cham, also vor 1803." }
+  - { name: "Schmaderer", vorname: "Andreas", ort: "Obertraubenbach", stand: "Halbhofbesitzer", was: "Heirat", quelle: "gda-heirat" }

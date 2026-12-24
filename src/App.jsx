@@ -142,13 +142,13 @@ const Familien = () => (
     {familien.map(f => (
       <article key={f.id} className="familie">
         <h3>{f.name}</h3><Text>{f.text}</Text>
-        <ol className="linie">{f.linie.map((g, i) => (
+        {f.linie && <ol className="linie">{f.linie.map((g, i) => (
           <li key={i}>
             <strong>{g.person}</strong>{g.geborene && <span>geborene {g.geborene}</span>}
             {g.partner && <span>heiratet {g.heirat} {g.partner}</span>}
             {g.notiz && <span className="leise">{g.notiz}</span>}
           </li>
-        ))}</ol>
+        ))}</ol>}
         <Offen>{f.offen}</Offen>
         <div className="fuss"><Status wert={f.status} /><Belege ids={f.quellen} /></div>
       </article>

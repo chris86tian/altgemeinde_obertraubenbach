@@ -153,9 +153,29 @@ ausgewertet:
     art: Datenbank
     link: "https://des.genealogy.net/eingabe-verlustlisten/search"
     hinweis: "Übernommen aus der Familienforschung Götz."
+  - id: gda-tattenbach
+    titel: "Staatsarchiv Landshut, Findbuch: Schlossarchiv Tattenbach"
+    art: Archiv
+    link: "https://www.gda.bayern.de/service/findmitteldatenbank/Kapitel/668d6a0e-33e4-4043-af5b-88cd00838b58"
+    abgerufen: "24.12.2026"
+    hinweis: "Als Suchauszug gelesen. Jahr und Signatur am Verzeichnis noch prüfen."
+  - id: gda-truemmer-hoetzing
+    titel: "Staatsarchiv Amberg, Findbuch: Zertrümmerung des Herrschaftsgutes in Hötzing"
+    art: Archiv
+    link: "https://www.gda.bayern.de/service/findmitteldatenbank/Kapitel/e16288ec-c6fe-4e1a-aedb-eb68ed429878"
+    abgerufen: "24.12.2026"
+    hinweis: "Im Verzeichnis „Hötzting“ geschrieben. Als Suchauszug gelesen."
+  - id: eckert
+    titel: "Familien Eckert und Volz: Adam Preis und Anna Maria Steinkirchner"
+    art: Familienforschung
+    link: "http://www.eckert-familytree.de/index.php?route=%2Ftree%2Feckertvolz%2Ffamily%2FF330%2FAdam-Preis-Anna-Maria-Steinkirchner"
+    abgerufen: "24.12.2026"
+    hinweis: "Privater Online-Stammbaum ohne sichtbaren Beleg. Als Suchauszug gelesen."
 
 # Noch nicht eingesehen, aber vielversprechend
 offen:
+  - titel: "Karl Gschwendner, Eduard Trinkerl: Rodinger Familien im 18. und 19. Jahrhundert, Roding 2000 (775 Seiten, ISBN 3-89650-100-3)"
+    warum: "Ortsfamilienbuch aus Kirchenbüchern und Briefprotokollen, mit Orts- und Namensregister. Viele Obertraubenbacher heirateten in Roding, das Buch dürfte der schnellste Weg zu ihren Familien sein."
   - titel: "Max Piendl: Das Landgericht Cham (Historischer Atlas von Bayern, Altbayern, Heft 8), München 1955"
     warum: "Nennt für jeden Ort die Höfe des 18. Jahrhunderts und ihre Grundherren. Bei der Bayerischen Staatsbibliothek digitalisiert, bitte dort nach Nanzing suchen."
   - titel: "Wolfgang Janka: Traubenbach - Trübenbach, in: Beiträge zur Geschichte im Landkreis Cham 24 (2007), S. 7 bis 20"
