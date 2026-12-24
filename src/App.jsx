@@ -170,9 +170,12 @@ const Gefallene = () => (
     <Soldaten liste={gefallene.vermisst} />
     <div className="woerter"><h2>Verwundet oder gefangen</h2>
       <ul className="heimkehr">{gefallene.zurueck.map((p, i) => <li key={i}><strong>{p.vorname} {p.name}</strong>, {p.ort}, {p.text}</li>)}</ul></div>
-    <Belege ids={['verlustlisten', 'stammrolle', 'denkmal-utb']} />
+    <Belege ids={['verlustlisten', 'stammrolle', 'denkmal-utb', 'chronik-goetz']} />
     <div className="woerter"><h2>Zweiter Weltkrieg</h2>
-      <p>Auf dem Denkmal in Untertraubenbach stehen auch die Toten und Vermissten von 1939 bis 1945, aber ohne Heimatdorf. Deshalb können wir sie noch nicht zuordnen. Die Namen stehen in der <a href={quelleNach['denkmal-utb'].link}>Abschrift des Denkmalprojekts</a>.</p>
+      <p>Zwei Brüder aus Obertraubenbach sind aus einer Familienchronik bekannt.</p></div>
+    <Soldaten liste={gefallene.zweiter} />
+    <div className="woerter">
+      <p>Auf dem Denkmal in Untertraubenbach stehen weitere Tote und Vermisste von 1939 bis 1945, aber ohne Heimatdorf. Deshalb können wir sie noch nicht zuordnen. Die Namen stehen in der <a href={quelleNach['denkmal-utb'].link}>Abschrift des Denkmalprojekts</a>.</p>
       <p>Haben Sie ein Sterbebild, einen Feldpostbrief oder ein Foto? <a href="#mitmachen">Dann helfen Sie uns bitte weiter.</a></p></div>
   </section>
 )

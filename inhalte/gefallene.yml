@@ -1,7 +1,7 @@
-# Soldaten des Ersten Weltkriegs aus der alten Gemeinde und aus Hötzing.
+# Soldaten beider Weltkriege aus der alten Gemeinde und aus Hötzing (zweiter = Zweiter Weltkrieg).
 # Quelle sind vor allem die amtlichen Verlustlisten. Deren Datum ist der Tag der Meldung, nicht der Todestag.
 gefallen:
-  - { name: "Götz", vorname: "Franz", ort: "Obertraubenbach", text: "6. Reserve-Infanterie-Regiment, gefallen am 10. September 1916 bei Körösmezö in den Karpaten", quelle: "stammrolle" }
+  - { name: "Götz", vorname: "Franz", ort: "Obertraubenbach", text: "Dienstknecht, 6. Reserve-Infanterie-Regiment, gefallen am 10. September 1916 bei Körösmezö in den Karpaten", quelle: "stammrolle" }
   - { name: "Heß", vorname: "Joseph", ort: "Obertraubenbach", text: "als tot gemeldet im Juli 1918", quelle: "verlustlisten", beleg: "Ausgabe 1994, S. 24894" }
   - { name: "Hölzl", vorname: "Johann", ort: "Obertraubenbach", text: "12. Reserve-Infanterie-Regiment, als tot gemeldet im Mai 1916", quelle: "verlustlisten", beleg: "Ausgabe 991, S. 12662" }
   - { name: "Höpfl", vorname: "Johann", ort: "Nanzing", text: "7. Infanterie-Regiment, seit Herbst 1916 vermisst, im Januar 1918 als tot gemeldet", quelle: "verlustlisten", beleg: "Ausgaben 1263 und 1772" }
@@ -39,3 +39,6 @@ zurueck:
   - { name: "Schneider", vorname: "Max", ort: "Obertraubenbach", text: "zweimal verwundet", quelle: "verlustlisten" }
   - { name: "Schoirer", vorname: "Joseph", ort: "Obertraubenbach", text: "zweimal verwundet", quelle: "verlustlisten" }
   - { name: "Schreiber", vorname: "Johann", ort: "Obertraubenbach", text: "gefangen 1917", quelle: "verlustlisten" }
+zweiter:
+  - { name: "Götz", vorname: "Johann", ort: "Obertraubenbach", text: "Hofbesitzer, geboren 1905. Seit dem 10. Oktober 1944 vermisst. Nach dem Bericht eines Kameraden bei einem Partisanenangriff in der Nähe von Belgrad gefallen", quelle: "chronik-goetz", beleg: "Chronik der Familie Götz" }
+  - { name: "Götz", vorname: "Xaver", ort: "Obertraubenbach", text: "Schneider, geboren 1913, gefallen am 2. Dezember 1942, einen Tag nach seinem 29. Geburtstag", quelle: "chronik-goetz", beleg: "Chronik der Familie Götz" }

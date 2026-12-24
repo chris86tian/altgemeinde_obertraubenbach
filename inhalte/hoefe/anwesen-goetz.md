@@ -11,4 +11,4 @@ besitzer:
   - { zeit: "ab 1929", name: "Johann Götz, gestorben 1944" }
   - { zeit: "bis 1959", name: "Maria Götz, geborene Ederer" }
 ---
-Ein kleines Anwesen, das Anna-Maria Hölzl 1879 als Heiratsgut mitbrachte. Franz Xaver Götz aus Wulting kaufte Grund dazu. Erben sollte sein Sohn Franz. Nach dessen Tod im Ersten Weltkrieg bekam es 1917 die Tochter Barbara.
+Ein kleines Anwesen. Um 1864 siedelte die Familie Hölzl an einen anderen Standort aus. So konnte Anna-Maria Hölzl das alte Haus 1879 als Heiratsgut mitbringen. Franz Xaver Götz aus Wulting kaufte Grund dazu. Erben sollte sein Sohn Franz. Nach dessen Tod im Ersten Weltkrieg bekam es 1917 die Tochter Barbara.
