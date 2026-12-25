@@ -184,9 +184,19 @@ ausgewertet:
     link: "https://hdbg.eu/wiederaufbau/orte/detail/cham/101"
     abgerufen: "24.12.2026"
     hinweis: "Als Suchauszug gelesen."
+  - id: brunner-heimatbuch
+    titel: "Johann Brunner: Heimatbuch des Bezirksamts Cham, S. 284 und 285"
+    art: Buch
+    hinweis: "Als Kopie im Familienbesitz gelesen. Das Jahr 1923 ist von Hand vermerkt."
+  - id: muggenthaler
+    titel: "Johann Muggenthaler: Dorf und Pfarrei Untertraubenbach, S. 3 und 4"
+    art: Buch
+    hinweis: "Als Kopie im Familienbesitz gelesen, Erscheinungsjahr noch offen."
 
 # Noch nicht eingesehen, aber vielversprechend
 offen:
+  - titel: "Johann Muggenthaler: Dorf und Pfarrei Untertraubenbach, ab S. 5"
+    warum: "Dort geht es mit Nanzing und dem Damenstift Obermünster weiter."
   - titel: "Karl Gschwendner, Eduard Trinkerl: Rodinger Familien im 18. und 19. Jahrhundert, Roding 2000 (775 Seiten, ISBN 3-89650-100-3)"
     warum: "Ortsfamilienbuch aus Kirchenbüchern und Briefprotokollen, mit Orts- und Namensregister. Viele Obertraubenbacher heirateten in Roding, das Buch dürfte der schnellste Weg zu ihren Familien sein."
   - titel: "Max Piendl: Das Landgericht Cham (Historischer Atlas von Bayern, Altbayern, Heft 8), München 1955"
