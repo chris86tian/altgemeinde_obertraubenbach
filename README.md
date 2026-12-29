@@ -9,7 +9,7 @@ Geschichte der alten Gemeinde Obertraubenbach (Landkreis Cham, selbstständig vo
 3. Neue Quelle? Zuerst in `inhalte/quellen.yml` eintragen und das Kürzel im Eintrag nennen.
 4. Speichern. Die Website baut sich neu. Fehlt eine Quelle, bricht der Bau mit einer klaren Meldung ab.
 
-Einzelne Personen kommen als eine Zeile in `inhalte/namen.yml`, Soldaten in `inhalte/gefallene.yml`.
+Höfe mit ihren Besitzern stehen in `inhalte/anwesen.yml` (Wechsel nur bis 1946), Einwohner und Bürgermeister in `inhalte/gemeinde.yml`. Nacherzählte Sagen aus Büchern brauchen in `momente` statt einer Einwilligung `art: nacherzählt` und eine Quelle. Einzelne Personen kommen als eine Zeile in `inhalte/namen.yml`, Soldaten in `inhalte/gefallene.yml`.
 
 ## Regeln
 

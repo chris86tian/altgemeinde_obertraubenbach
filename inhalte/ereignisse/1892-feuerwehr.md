@@ -1,10 +1,9 @@
 ---
-zeit: "1892"
+zeit: "24. September 1892"
 sortierung: 1892
-titel: "Die Feuerwehr Obertraubenbach wird gegründet"
+titel: "26 Männer gründen die Feuerwehr"
 thema: Dorfleben
-status: ungeklärt
-quellen: [landkreis-feste, gemeinde-ffw]
-offen: "Das Jahr ist errechnet. Ein Protokollbuch oder eine Festschrift würde es belegen."
+status: belegt
+quellen: [ffw-chronik]
 ---
-2017 feierte die Freiwillige Feuerwehr ihr 125-jähriges Gründungsfest. Daraus ergibt sich 1892 als Gründungsjahr.
+Der Anstoß kommt von oben. Das Bezirksamt Cham will die Löschspritze nur fördern, wenn es auch Leute gibt, die sie bedienen können. Vier Tage nach der Gründung meldet Bürgermeister Sturm aus Nanzing 26 Mitglieder. Erster Kommandant ist Johann Höpfl aus Nanzing, der Steiger heißt Johann Hölzl.

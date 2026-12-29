@@ -59,3 +59,37 @@ personen:
   - { name: "Knott", vorname: "Joseph", ort: "Nanzing", stand: "Söldnerssohn", was: "Heirat, kommt aus Michelsneukirchen", quelle: "gda-heirat" }
   - { name: "Lankes", vorname: "Wilhelm", ort: "Obertraubenbach", stand: "Halbbauer", was: "streitet mit Sophia Urban um ein Fahrtrecht", quelle: "gda-pfleg", hinweis: "Vor dem Pfleggericht Cham, also vor 1803." }
   - { name: "Schmaderer", vorname: "Andreas", ort: "Obertraubenbach", stand: "Halbhofbesitzer", was: "Heirat", quelle: "gda-heirat" }
+  - { name: "Urban", vorname: "Bernhardt", ort: "Nanzing", was: "zahlt 2 Gulden 10 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Urban", vorname: "Andre", ort: "Nanzing", was: "zahlt 1 Gulden 47 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Höpfl", vorname: "Christoph", ort: "Nanzing", was: "zahlt 1 Gulden 45 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe", hinweis: "Geschrieben Hepfl. Schon 1546 mit zwei Höfen genannt." }
+  - { name: "Piendl", vorname: "Martin", ort: "Nanzing", was: "zahlt 1 Gulden 45 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe", hinweis: "Geschrieben Peyndl." }
+  - { name: "Reytter", vorname: "Wolff", ort: "Nanzing", was: "zahlt 51 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Neydeckher", vorname: "Andre", ort: "Nanzing", was: "zahlt 8 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Visch", vorname: "Hans", ort: "Nanzing", was: "zahlt 4 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Rott", vorname: "Erhardt", ort: "Nanzing", was: "zahlt 4 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Groskopf", vorname: "Thoman", ort: "Nanzing", was: "zahlt 4 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Huetman", vorname: "Hans", ort: "Nanzing", stand: "Hirte", was: "zahlt 4 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Weigl", vorname: "Mathes", ort: "Achterlingshof", was: "zahlt 30 Kreuzer Türkensteuer", jahr: "1567", quelle: "lausser-hoefe" }
+  - { name: "Aumer", vorname: "Jörg", ort: "Obertraubenbach", stand: "Bauer und Dorfhauptmann", was: "streitet um seine Schafherde", jahr: "1576", quelle: "muggenthaler-schafkrieg" }
+  - { name: "Aumer", vorname: "Peter", ort: "Obertraubenbach", stand: "Bauer", was: "streitet mit seinem Bruder Jörg um die Schafherde", jahr: "1576", quelle: "muggenthaler-schafkrieg" }
+  - { name: "Resch", vorname: "Matheus", ort: "Obertraubenbach", stand: "Bauernsohn", was: "heiratet Walburga Söllpaur aus Penting", jahr: "1627", quelle: "lausser-hoefe" }
+  - { name: "Chlenauer", vorname: "Hirel", ort: "Obertraubenbach", was: "sitzt auf dem späteren Schusterhof", jahr: "1388", quelle: "ritscher-schusterhof" }
+  - { name: "Schuster", vorname: "Martin", ort: "Obertraubenbach", was: "bekommt den späteren Schusterhof zu Leibrecht", jahr: "1457", quelle: "ritscher-schusterhof" }
+  - { name: "Jobst", vorname: "Georg", ort: "Obertraubenbach", was: "kauft das Erbrecht am Schusterhof", jahr: "1568", quelle: "ritscher-schusterhof" }
+  - { name: "Höpfl", vorname: "Thomas", ort: "Nanzing", was: "heiratet die Bauerswitwe Katharina Piendl", jahr: "1767", quelle: "lausser-hoefe" }
+  - { name: "Oswald", vorname: "Katharina", ort: "Obertraubenbach", stand: "Bauerntochter", was: "heiratet Stefan Steger in Haid am Bühl", jahr: "1791", quelle: "lausser-hoefe", hinweis: "Ihre Eltern sind Thomas Oswald und Magdalena, geborene Schwarzfischer." }
+  - { name: "Steger", vorname: "Stefan", ort: "Haid am Bühl", stand: "Zimmermann", was: "kauft den Bauplatz für das erste Haus", jahr: "1789", quelle: "lausser-hoefe" }
+  - { name: "Schreiber", vorname: "Michael", ort: "Greinerhäusl", stand: "Taglöhner", was: "baut das Greinerhäusl", jahr: "1808", quelle: "bucher-gemeinde" }
+  - { name: "Steinkirchner", vorname: "Stefan", ort: "Hartlsölden", was: "gründet Hartlsölden", jahr: "1830", quelle: "lausser-hoefe" }
+  - { name: "Christoph", vorname: "Anton", ort: "Hötzing", stand: "Kufner und Häusler", was: "kommt aus Neukirchen", jahr: "1801", quelle: "lausser-hoefe" }
+  - { name: "Meier", vorname: "Johann", ort: "Hötzing", stand: "Gutsverwalter", was: "heiratet in die Familie Drechsler ein, kommt aus Göttling", jahr: "1828", quelle: "lausser-hoefe" }
+  - { name: "Jäger", vorname: "Franz", ort: "Wulting", stand: "Weber", was: "kauft das Hirtenhaus", jahr: "1807", quelle: "lausser-hoefe" }
+  - { name: "Jäger", vorname: "Agnes", ort: "Wulting", was: "heiratet Martin Pindl aus Nanzing", jahr: "1821", quelle: "lausser-hoefe" }
+  - { name: "Biendl", vorname: "Alois", ort: "Biendlseigen", stand: "Zimmergeselle", was: "heiratet Maria Schleinkofer aus Schorndorfsried und baut Biendlseigen", jahr: "1868", quelle: "lausser-hoefe" }
+  - { name: "Schneider", vorname: "Josef", ort: "Haid am Bühl", stand: "Schneider", was: "kauft Grund von der Kernmühle und baut das Schneiderhäusl", jahr: "1829", quelle: "lausser-hoefe" }
+  - { name: "Kolbeck", vorname: "Josef", ort: "Kernmühle", was: "verkauft ein Stück Grund an Josef Schneider", jahr: "1829", quelle: "lausser-hoefe" }
+  - { name: "Sturm", vorname: "Martin", ort: "Nanzing", was: "Bürgermeister, meldet die Gründung der Feuerwehr", jahr: "1892", quelle: "ffw-chronik" }
+  - { name: "Höpfl", vorname: "Johann", ort: "Nanzing", was: "erster Kommandant der Feuerwehr", jahr: "1892", quelle: "ffw-chronik" }
+  - { name: "Hölzl", vorname: "Johann", ort: "Obertraubenbach", was: "Steiger bei der Gründung der Feuerwehr", jahr: "1892", quelle: "ffw-chronik" }
+  - { name: "Höpfl", vorname: "Maria", ort: "Hartlsölden", was: "Fahnenmutter der Feuerwehr", jahr: "1923", quelle: "ffw-chronik" }
+  - { name: "Wanninger", vorname: "Katharina", ort: "Nanzing", was: "Fahnenbraut der Feuerwehr", jahr: "1923", quelle: "ffw-chronik" }

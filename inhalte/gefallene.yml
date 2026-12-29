@@ -42,3 +42,5 @@ zurueck:
 zweiter:
   - { name: "Götz", vorname: "Johann", ort: "Obertraubenbach", text: "Hofbesitzer, geboren 1905. Seit dem 10. Oktober 1944 vermisst. Nach dem Bericht eines Kameraden bei einem Partisanenangriff in der Nähe von Belgrad gefallen", quelle: "chronik-goetz", beleg: "Chronik der Familie Götz" }
   - { name: "Götz", vorname: "Xaver", ort: "Obertraubenbach", text: "Schneider, geboren 1913, gefallen am 2. Dezember 1942, einen Tag nach seinem 29. Geburtstag", quelle: "chronik-goetz", beleg: "Chronik der Familie Götz" }
+  - { name: "Wutz", vorname: "Johann", ort: "Haid am Bühl", text: "geboren 1905, in Stalingrad vermisst", quelle: "lausser-hoefe", beleg: "Festschrift 1992, S. 105" }
+  - { name: "Wutz", vorname: "Ludwig", ort: "Haid am Bühl", text: "geboren am 18. Mai 1919, gefallen am 26. September 1942 in Russland", quelle: "lausser-hoefe", beleg: "Festschrift 1992, S. 106" }

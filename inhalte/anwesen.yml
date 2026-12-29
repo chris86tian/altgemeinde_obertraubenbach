@@ -1,0 +1,100 @@
+# Alle Höfe und Häuser mit ihren Besitzern nach Hans Lausser (Festschrift der Feuerwehr, 1992, S. 81 bis 93).
+# Besitzer: [Zeit, Familienname, Zusatz]. Wechsel nach 1946 und heutige Bewohner lassen wir weg.
+# Hausnummern aus dem Urkataster von 1840. "hof" verweist auf einen ausführlichen Eintrag in inhalte/hoefe/.
+quellen: [lausser-hoefe]
+anwesen:
+  - ort: Obertraubenbach
+    kuerzel: otb
+    haeuser:
+      - { nr: "1", name: "Treflhof", auch: "beim Mayr, Hausname Götz", groesse: "1/2", grundherr: "Rentamt Cham", hof: anwesen-goetz, besitzer: [["", "Höpfl"], ["1673", "Mayr", "aus Thierling, Kauf"], ["1710", "Hölzl", "aus Pösing, Heirat"], ["1879", "Götz", "aus Wulting, Heirat"], ["1917", "Preis"], ["1929", "Götz"]] }
+      - { nr: "2", name: "Werthammer Gut", auch: "Peterbauer, Hausname Peternhof", groesse: "1/2", grundherr: "Obermünster Regensburg", besitzer: [["", "Weigl"], ["1726", "Schmaderer", "Peter, aus Plattenhöhe"], ["1860", "Schegerer", "Kauf"], ["1864", "Götz"], ["1875", "Heß", "Tausch"], ["1893", "Hornauer", "Kauf, mit Nr. 16 vereinigt"]] }
+      - { nr: "3", name: "Nußharthof", auch: "Kaiserhof, Hausname Seebauer", groesse: "1/2", grundherr: "selbsteigen", besitzer: [["1732", "Bauer"], ["1846", "Heubel"], ["1862", "Seebauer", "aus Wulfing, Kauf"]] }
+      - { nr: "4", name: "Hirtenhaus", auch: "Hausname Heß", grundherr: "Gemeinde", notiz: "1812 waren Haus und Stall abgebrochen. Das Gemeindeholz war schon 1805 verteilt.", besitzer: [["1860", "Heß", "Kauf"], ["1895", "Schmaderer"], ["1896", "Heß"]] }
+      - { nr: "5", name: "Ahorngut", auch: "Mandlbauer, Hausname Laußer", groesse: "1/2", grundherr: "Obermünster Regensburg", besitzer: [["1759", "Weber"], ["1789", "Berg"], ["1826", "Schegerer"], ["1864", "Kleber", "Gastwirt in Roding, für zwei Tage"], ["1864", "Schegerer"], ["1872", "Ederer", "Josef, aus Wulfing, Kauf"], ["1879", "Ederer", "Michael, aus Wulfing"]] }
+      - { nr: "6", name: "Drechslerhof", auch: "Troschlerhof, beim Schutt, Hausname Löil", groesse: "1/1", grundherr: "kurfürstliches Lehen", notiz: "Der Besitzer durfte Wasser vom Hirtangerbrunnen in seinen Hof leiten, so steht es 1838 im Urkataster. „Löil“ kommt von Leonhard.", besitzer: [["1714", "Urban", "Leonhard"], ["1740", "Preis"]] }
+      - { nr: "7", name: "Fischerhof", auch: "Beierberge, Hausname Böhm", groesse: "1/2", grundherr: "selbsteigen", besitzer: [["", "Hecherl"], ["1711", "Auburger"], ["1729", "Schwarzfischer"], ["1767", "Bach", "aus Nanzing"], ["1781", "Prantl"], ["1837", "Preis"], ["1844", "Prantl"], ["1864", "Böhm"]] }
+      - { nr: "8", name: "Paurn Gut", auch: "Hausnamen Schleiferbauer, Schoierer", groesse: "1/2", grundherr: "kurfürstliches Lehen", notiz: "Der Bauer von 1796 kam vielleicht vom Schleiferbauernhof in Wulting. Das würde den Hausnamen erklären.", besitzer: [["", "Bauer"], ["1763", "Piendl", "aus Nanzing"], ["1796", "Bauer"], ["1818", "Heuberger", "aus Oberlintach, Heirat"], ["1830", "Schoierer", "nach der Zertrümmerung"]] }
+      - { nr: "9", name: "Lankeshof", groesse: "1/2", grundherr: "selbsteigen", notiz: "Erloschen. Familie und Hausname zogen auf Nr. 11 um.", besitzer: [["um 1700", "Aumeier"], ["1710", "Payl", "Gandkauf"], ["1713", "Dietlmayr", "aus Wetterfeld, Tausch"], ["1718", "Pergmann", "Januar, Heirat"], ["1718", "Lankes", "Dezember, aus Trübenbach"], ["1842", "Aumer", "aus Nanzing, Heirat"]] }
+      - { nr: "10", name: "Zisler", groesse: "1/2", grundherr: "Hofmark Thierlstein", besitzer: [["", "Haas"], ["1687", "Greiner"], ["1688", "Haas"], ["1692", "Zisler", "aus Rissing, Kauf"], ["1854", "Berg"], ["1850er", "Zisler"], ["1861", "Höpfl", "aus Nanzing"]] }
+      - { nr: "11", name: "Urban", auch: "Multerer, Hausname Lankes", groesse: "1/4", grundherr: "Hofmark Thierlstein", besitzer: [["", "Aumeier"], ["1734", "Ziereis", "aus Zimmering"], ["1759", "Urban", "aus Obertraubenbach"], ["1870er", "Rothfischer", "Johann, Metzger in Roding, zertrümmert den Hof"], ["1878", "Heuberger", "Andreas, Kauf"], ["1887", "Schneider"], ["1887", "Heuberger", "Andreas"], ["1896", "Aumer", "Johann, von Nr. 9, für 1.650 Mark"]] }
+      - { nr: "11 1/2", name: "Winterl", besitzer: [["1887", "Heiberger", "Andreas, danach erloschen"], ["1931", "Hornauer", "neu eröffnet"], ["1939", "Winterl"]] }
+      - { nr: "12", name: "Lerchenfeldhof", auch: "Malterer", grundherr: "Stadt Cham", notiz: "1926 mit dem Rabenhof vereinigt.", besitzer: [["", "Fischer"], ["1739", "Ziehrer", "aus Niederhof"], ["1752", "Oswald", "aus Kreuth, Gandkauf"], ["", "Pazl", "Heirat"], ["1777", "Picherl", "aus Haschaberg"], ["1785", "Malterer", "aus Albersdorf"], ["1817", "Ruhland", "aus Wetterfeld"]] }
+      - { nr: "13", name: "Urbanhof", auch: "Hausname Peter", groesse: "1/1", grundherr: "Pauliner, Landgericht", notiz: "Der Hausname kam mit den Schmaderer von Nr. 2.", besitzer: [["", "Urban", "Hans"], ["1694", "Kagermeier", "Hans Ulrich, Tausch"], ["1722", "Urban", "aus Hagendorf, Heirat"], ["1818", "Steiner", "Michael, aus Gutmanning, zertrümmert den Hof"], ["1830", "Heß", "kauft den Rest"], ["1864", "Schmaderer"]] }
+      - { nr: "14", name: "Rabenhof", auch: "Hausname Malterer", grundherr: "Obermünster Regensburg", notiz: "1627 heiratet Matheus Resch, Sohn des Bauern Georg Resch, die Bauerntochter Walburga Söllpaur aus Penting. Die Familie war also schon kurz nach 1600 im Dorf.", besitzer: [["vor 1627", "Resch"], ["1880", "Ruhland", "von Nr. 12, Kauf"]] }
+      - { nr: "15", name: "Leerhaus", auch: "Oberer Malterer", besitzer: [["", "Heuberger"], ["1831", "Götz"], ["1862", "Ellmann"], ["1879", "Ruhland"]] }
+      - { nr: "16", name: "Zenger Gut", auch: "Hausname Schuster", groesse: "1/4", grundherr: "Kollegiatstift St. Johann, Regensburg", hof: schusterhof, besitzer: [["1457", "Schuster", "Martin"], ["vor 1660", "Kagermayer"], ["um 1707", "Schreiner"], ["1725", "Pärzl"], ["1772", "Bach", "Johann, Heirat"], ["1794", "Hornauer", "Jakob, Heirat"]] }
+      - { nr: "17", name: "Kagerhäusler", auch: "Hausname Mühlhäusler", groesse: "1/8", grundherr: "Hofmark Thierlstein", besitzer: [["", "Niederhofer"], ["", "Biendl"], ["1840", "Jakermeier", "aus Kirchenrohrbach"]] }
+      - { nr: "18", name: "Steinbauer", auch: "Hausname Malterer Hans", besitzer: [["", "Steinbauer"], ["1873", "Zierer", "Kauf, Neubau 1881"], ["1903", "Ruhland", "Kauf"]] }
+      - { nr: "19", name: "Hölzl", auch: "Hausname Hölzlmoier", notiz: "Neubau 1864/65, von Nr. 1 abgetrennt.", besitzer: [["1865", "Hölzl"]] }
+      - { nr: "20", name: "Eckl", auch: "Hausname Mühlhäusler Josef", besitzer: [["1887", "Schneider"], ["1900", "Eckl", "Kauf"]] }
+      - { nr: "21", name: "Götz", notiz: "Für Götz steht in der Festschrift 1823. Der Reihe nach ist wohl 1923 gemeint.", besitzer: [["1873", "Unfried"], ["1874", "Höpfl"], ["1875", "Aumer"], ["1877", "Hirmer"], ["1890", "Auer"], ["1909", "Preis"], ["1923?", "Götz"], ["1927", "Preis"]] }
+  - ort: Nanzing
+    kuerzel: nan
+    haeuser:
+      - { nr: "1", name: "Os", auch: "Hartl, Stegerhäusl, Hausname Fuchs", groesse: "1/4", grundherr: "Hofmark Thierlstein", notiz: "Um 1700 vom Pleinerhof (Nr. 5) abgetrennt.", besitzer: [["1706", "Pleiner", "Leonhard"], ["1711", "Aßn", "Georg, aus Penting, Heirat"], ["", "Pusl", "Wolfgang"], ["1753", "Lecker", "aus Untertraubenbach, Kauf"], ["1779", "Zollner", "aus Radling, Kauf"], ["1780", "Winterl", "aus Untertraubenbach, Kauf"], ["1798", "Steinkirchner", "Christoph, ab 1825 Stefan"], ["1830", "Steger", "Stefan, aus Haid"], ["1839", "Karl", "aus Diebersried, Kauf"], ["1862", "Zierer", "Neubau 1897"], ["1907", "Grünhut", "Hermann, in Cham, Kauf"], ["1908", "Nerf", "Kauf"], ["1930", "Fuchs", "aus Haid, Heirat"]] }
+      - { nr: "2", name: "Singerhof", auch: "beim Piendl", groesse: "1/1", grundherr: "Obermünster Regensburg", notiz: "Seit 1545 lückenlos nachgewiesen. 1567 schrieb man Peyndl, später auch Pintl, Pindl und Biendl.", besitzer: [["1545", "Piendl"]] }
+      - { nr: "3", name: "Pfeifferhof", auch: "beim Tonibauern, Hausname Mauerer Fere", groesse: "1/1", grundherr: "Obermünster Regensburg", notiz: "Der Name des Besitzers von 1776 ist im Scan abgeschnitten, er beginnt mit „Ba“.", besitzer: [["1663", "Urban"], ["1740", "Irrgang"], ["1746", "Wanninger", "aus Unteraigen, 1770 an Simon Eyban verpachtet"], ["1776", "Ba…", "aus Schlammering"], ["1898", "Irrgang", "aus Penting"], ["1903", "Ruhland"], ["1911", "Wanninger"]] }
+      - { nr: "4", name: "Bachhof", auch: "beim Bach", groesse: "1/2", grundherr: "Obermünster Regensburg", notiz: "1923 erloschen.", besitzer: [["1651", "Kaiser"], ["1692", "Bach", "aus Obertraubenbach"], ["1808", "Bauer"], ["1869", "Limmer"], ["1871", "Ruhland", "von Nr. 5"]] }
+      - { nr: "5", name: "Pleiner", auch: "beim Deml", groesse: "1/1", grundherr: "Hofmark Thierlstein", besitzer: [["um 1670", "Pleiner"], ["1801", "Steinkirchner", "aus Stadl"], ["1819", "Bauer"], ["1856", "Ruhland"], ["1920er", "Kienberger"]] }
+      - { nr: "6", name: "Urban", auch: "Hausname Deml Hans", groesse: "1/2", grundherr: "Obermünster Regensburg", besitzer: [["1688", "Urban"], ["1763", "Heuberger"], ["1835", "Hornauer"], ["1893", "Lindinger", "Johann, mit Johann Rothfischer in Roding, für wenige Wochen"], ["1893", "Ruhland", "Hans"]] }
+      - { nr: "7", name: "Wirt", groesse: "1/2", grundherr: "Hofmark Thierlstein", besitzer: [["um 1700", "Pinkl"], ["1710", "Bayerweck", "Gandkauf"], ["1716", "Mader", "Egid, aus der Schweiz, Pächter"], ["1716", "Stein", "Martin, aus Kraudberg bei Freising, Pächter"], ["1719", "Schmidbauer", "aus Trefling"], ["1825", "Silberhorn", "Franz, Bierbrauer, Kauf"], ["1825", "Prem", "Anton, aus Strahlfeld, Kauf"], ["1852", "Prantl", "Johann, Kauf"], ["1856", "Riederer", "Josef, Kauf"], ["1857", "Steinkirchner", "Johann"], ["1861", "Hornauer", "Josef, Kauf"], ["", "Sturm", "Martin, aus Ellersdorf, Heirat"], ["1895", "Kerscher", "aus Roding"], ["1895", "Sauer", "Hötzing, Kauf"], ["1904", "Schmidbauer", "aus Schorndorf, Heirat"]] }
+      - { nr: "8", name: "Thann", auch: "Hausname Schnell", groesse: "1/2", grundherr: "Obermünster Regensburg", besitzer: [["um 1650", "Zepf"], ["1669", "Schnell", "Vetter des Zepf"], ["1798", "Hartl", "von Reishof"], ["1818", "Schnell"], ["1893", "Krottenthaler", "aus Hutting, Kauf"], ["1903", "Höpfl", "Kauf"]] }
+      - { nr: "9", name: "Bräu", groesse: "1/1", grundherr: "Obermünster Regensburg", notiz: "1836 brennt der Bräuhof ab.", besitzer: [["", "Urban"], ["1621", "Himmelstoß", "Stefan"], ["1693", "Prey"], ["1743", "Brunner"], ["1780", "Roider", "Heirat"], ["1801", "Brunner", "Tausch mit einem Hof in Knötzing"]] }
+      - { nr: "10", name: "Schmied", groesse: "1/4", grundherr: "Hofmark Thierlstein", besitzer: [["um 1730", "Steinegger"], ["1811", "Bauer", "aus Schorndorfsried"], ["1856", "Nerf", "aus Walderbach"]] }
+      - { nr: "11", name: "Höpfl", groesse: "1/1", grundherr: "Obermünster Regensburg", notiz: "Schon 1546 besitzt Christoph Höpfl zwei Höfe in Nanzing. Er steht in einem Musterungsregister.", besitzer: [["1546", "Höpfl"]] }
+      - { nr: "12", name: "Berghof", auch: "Aumer, Hausname Sturm", groesse: "1/2", grundherr: "Obermünster Regensburg", besitzer: [["", "Piendl"], ["1661", "Urban", "Heirat"], ["1675", "Maier", "aus Thierling, Kauf"], ["1743", "Aumeier", "aus Litzling, Heirat"], ["1912", "Scheubeck"], ["1919", "Sturm", "aus Penting"]] }
+      - { nr: "12 1/2", name: "Bücherl", notiz: "Austragshaus und Grund von Nr. 12.", besitzer: [["1913", "Bücherl", "Kauf"]] }
+      - { nr: "13", name: "Hüthaus", grundherr: "Gemeinde", notiz: "Das Haus des Dorfhirten, 1840 mit Stall, Stadel und Backofen. Erloschen.", besitzer: [] }
+      - { nr: "14", name: "Schneider", auch: "Hausname Höpflmauerer", notiz: "Neu gebaut auf Grund von Wolf Piendl (Nr. 2).", besitzer: [["1830", "Winterl", "Andre, Schneider aus Untertraubenbach"], ["1848", "Höpfl", "Kauf"]] }
+      - { nr: "18", name: "Feldschmied", notiz: "1856 von Georg Bauer gegründet, als er sein Haus Nr. 10 verkaufte. Eine Schmiede gab es dort nie.", besitzer: [["1856", "Bauer", "Georg"], ["1867", "Zisler", "aus Obertraubenbach"], ["1868", "Aumer"], ["1883", "Irrgang", "aus Hötzing, stammt aus Wulting"], ["1912", "Nichtl", "aus Nassen"]] }
+      - { nr: "19", name: "Schmaderer", auch: "Hausname Peter", notiz: "1926 neu gebaut, von Nr. 2 abgetrennt.", besitzer: [["1926", "Schmaderer", "Andreas, aus Obertraubenbach, und Maria Piendl"]] }
+  - ort: Wulting
+    kuerzel: wul
+    haeuser:
+      - { nr: "1", name: "Kopperhof", auch: "Hausname Schmaderer", groesse: "1/1", grundherr: "Kastenamt Cham", notiz: "Bei den Schmaderer von 1640 ist die Verbindung unsicher.", besitzer: [["1640", "Schmaderer"], ["1671", "Aumeier"], ["1733", "Hausladen"], ["1780", "Lausser"]] }
+      - { nr: "2", name: "Hötzlhof", groesse: "1/1", grundherr: "Kastenamt Cham", besitzer: [["", "Haller"], ["1633", "Roider"], ["1662", "Hötzl"], ["1807", "Lausser", "von Nr. 1"], ["1861", "Pregler"]] }
+      - { nr: "3", name: "Irrganghof", auch: "Hausname Schleiferbauer", groesse: "1/1", grundherr: "Kastenamt Cham", besitzer: [["", "Höpfl"], ["1660", "Pfeilschifter", "Tausch"], ["1748", "Irrgang", "aus Laichstätt"], ["1774", "Paur", "von Nr. 4, Tausch"], ["1782", "Dendorfer", "aus Penting"]] }
+      - { nr: "3 1/2", name: "Schleiferbauernhäusl", notiz: "1861 als Austragshaus gebaut.", besitzer: [["1861", "Dendorfer", "Johann"], ["1927", "Dendorfer", "Josef"]] }
+      - { nr: "4", name: "Zuckerhof", auch: "Hausname Bauer", groesse: "1/1", grundherr: "Stadt Cham", besitzer: [["1732", "Paur"], ["1774", "Irrgang", "Tausch mit Nr. 3"]] }
+      - { nr: "5", name: "Meiersölde", auch: "Schneider, Hausname Amerhans", groesse: "1/4", grundherr: "selbsteigen", besitzer: [["1640", "Urlacher"], ["1678", "Pfeifer"], ["1686", "Michl", "später in Brunn"], ["1740", "Niedermayer"], ["1815", "Schlecht"], ["1848", "Schmidbauer"]] }
+      - { nr: "6", name: "Aman", auch: "Hausname Steffl", groesse: "1/4", grundherr: "Pfarrei Pemfling", notiz: "Der Hausname kommt von Stefan Aman.", besitzer: [["um 1700", "Aman"], ["1735", "Aman", "Stefan"], ["1774", "Irrgang", "von Nr. 4"], ["1924", "Hötzl"]] }
+      - { nr: "7", name: "Schmetterer Hofgut", auch: "Hausname Ammer", groesse: "1/2", grundherr: "Stadt Cham", besitzer: [["", "Roider"], ["1678", "Aman"], ["1757", "Schmidbauer", "aus Knöbling"], ["1921", "Meier", "aus Ried"]] }
+      - { nr: "8", name: "Hirtenhaus", auch: "der Weber, Schmadererhäusl", grundherr: "Gemeinde", hof: hirtenhaus-wulting, besitzer: [["1807", "Jäger", "Franz, Weber, für 350 Gulden"], ["1821", "Pindl", "Martin, aus Nanzing, Heirat"], ["1831", "Götz", "Michael, für 550 Gulden"], ["1876", "Lausser", "von Nr. 1"]] }
+  - ort: Haid am Bühl
+    kuerzel: haid
+    haeuser:
+      - { nr: "1", name: "Beim Fickerl", auch: "Hausname Brumer", groesse: "1/32", grundherr: "Hötzing", besitzer: [["1796", "Schwarzfischer"], ["1835", "Steger", "Georg, für 800 Gulden"], ["1837", "Brumer", "aus Untertraubenbach, für 385 Gulden ohne die Felder"], ["1904", "Fuchs", "aus Untertraubenbach"]] }
+      - { nr: "2", name: "Mauerer", groesse: "1/8", grundherr: "Hötzing", notiz: "Benannt nach dem Beruf. 1871 wurde ein zweites Haus abgetrennt.", besitzer: [["1802", "Wanninger"]] }
+      - { nr: "2 1/2", name: "Mauerer Andre", auch: "früher Mauerer Sepp", besitzer: [["1871", "Wanninger"]] }
+      - { nr: "3", name: "Steger", groesse: "1/32", grundherr: "Hötzing", notiz: "Das erste Haus auf der Haid.", besitzer: [["1789", "Steger"], ["1870", "Wutz"], ["1928", "Höpfl", "aus Obertraubenbach, Heirat 1930"]] }
+      - { nr: "4", name: "Beim Bücherl", groesse: "1/8", grundherr: "Hötzing", besitzer: [["1805", "Bücherl"], ["", "Wanninger"]] }
+      - { nr: "5", name: "Schneiderhäusl", auch: "Mühlhäusl", groesse: "1/32", grundherr: "Hötzing", notiz: "Von der Kernmühle abgetrennt. Nach 1899 abgebrochen und zu einem Feld gemacht.", besitzer: [["1829", "Schneider", "Josef, Schneider aus Klessing"], ["1899", "Wutz", "Kauf"]] }
+  - ort: Hötzing
+    kuerzel: hoe
+    haeuser:
+      - { nr: "1", name: "Gut Hötzing", hof: hoetzing, notiz: "Alle Besitzer stehen im ausführlichen Eintrag.", besitzer: [] }
+      - { nr: "2", name: "Familie Drechsler", notiz: "Erloschen.", besitzer: [["", "Drechsler", "Söldner"], ["1828", "Meier", "Johann, Gutsverwalter aus Göttling, Heirat"], ["1862", "Reitzenstein", "Kauf für 11.000 Gulden"]] }
+      - { nr: "3", name: "Beim Schreiner", notiz: "Erloschen.", besitzer: [["", "Haimerl", "Johann"], ["1834", "Heimerl", "Josef"], ["1852", "Schacky"]] }
+      - { nr: "4", name: "Familie Wanninger", notiz: "Weber und Häusler. Erloschen.", besitzer: [["1810", "Wanninger"], ["1854", "Schacky"]] }
+      - { nr: "5", name: "Familie Christoph", notiz: "Erloschen. Wohl die „Binderbehausung“, das letzte der kleinen Anwesen beim Schloss.", besitzer: [["1801", "Christoph", "Anton, Kufner, aus Neukirchen"], ["1874", "Heigl"], ["1900", "Scheubeck"], ["1901", "Grünhut", "Hermann, Cham"], ["1901", "Sauer", "Hötzing"]] }
+  - ort: Kernmühle
+    kuerzel: ker
+    haeuser:
+      - { nr: "1", name: "Kernmühle", auch: "Hausname Hötzinger Mühle", groesse: "1/8", grundherr: "Kloster Schönthal", besitzer: [["", "Gutsherrschaft Hötzing"], ["1783", "Kolbeck"]] }
+  - ort: Achterlingshof
+    kuerzel: ach
+    haeuser:
+      - { nr: "15", name: "Achterlingshof", auch: "Hausname Wachtlhof", groesse: "7/8", grundherr: "freies Eigentum", notiz: "Die Hausnummer zählt nach Nanzing. 1567 zahlt hier Mathes Weigl Türkensteuer.", besitzer: [["1567", "Weigl", "Mathes"], ["1626", "Reichersdorfer"], ["", "Haller"], ["1636", "Urban"], ["1693", "Steinkirchner", "aus Bayerberg"], ["1854", "Piendl", "aus Willetsstetten"], ["1900", "Ederer", "aus Klessing"]] }
+  - ort: Greinerhäusl
+    kuerzel: gre
+    haeuser:
+      - { nr: "16", name: "Greinerhäusl", groesse: "1/8", notiz: "Vom Achterlingshof abgetrennt. Ein Name von 1878 ist im Scan abgeschnitten, er beginnt mit „Wink“.", besitzer: [["1808", "Schreiber", "Michael, vorher Taglöhner in Nanzing"], ["", "Pfeilschifter", "Heirat"], ["1865", "Schreiber"], ["1875", "Golpl", "aus Mitterdorf, Kauf"], ["1878", "Wink…", "aus Kager, Heirat"], ["1881", "Spreizer", "aus Elend"], ["1933", "Höpfl", "aus Obertraubenbach"]] }
+      - { nr: "16 1/2", name: "Spreitzer", auch: "Greinerhäusl 2", besitzer: [["", "Weinfurtner"], ["1872", "Spreitzer"], ["1915", "Bräu"]] }
+  - ort: Hartlsölden
+    kuerzel: har
+    haeuser:
+      - { nr: "17", name: "Hartlsölden", auch: "Hausname Hartlsteffl", groesse: "1/4", grundherr: "Hofmark Thierlstein", besitzer: [["1830", "Steinkirchner", "Stefan, aus Nanzing Nr. 1"], ["1859", "Brunner", "aus Nanzing"], ["1890", "Höpfl", "aus Nanzing"]] }
+  - ort: Biendlseigen
+    kuerzel: bie
+    haeuser:
+      - { nr: "1", name: "Biendlseigen", besitzer: [["um 1868", "Biendl", "Alois, Zimmergeselle aus Laichstätt, und Maria Schleinkofer"]] }

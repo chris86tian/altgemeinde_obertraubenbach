@@ -69,3 +69,18 @@ nav{position:static}.orte{columns:1}
 .impressum h3{margin-top:36px}
 footer a{color:inherit}
 .heimkehr{columns:2 300px;column-gap:48px;margin:16px 0 20px}.heimkehr li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--linie)}
+
+.momente{display:grid;gap:56px 64px}.moment .wann{color:var(--ziegel);font-weight:600;margin:0}.moment h3{font-size:30px;margin-top:2px}.mehr{margin-top:80px;padding-top:40px;border-top:6px solid var(--wasser)}
+@media(min-width:900px){.momente{grid-template-columns:1fr 1fr}}
+.gemeinde{margin-top:72px}.gemeinde h2{font-size:32px;margin-bottom:12px}.tabelle{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:7px 6px;border-bottom:1px solid var(--linie)}th:first-child{text-align:left}tbody th{font-weight:400}
+.anwesen{margin-top:88px}.haeuser{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:40px 48px;margin-bottom:24px}
+.haeuser article{border-top:3px solid var(--tinte);padding-top:12px;scroll-margin-top:80px}.haeuser p{font-size:16px}
+.nr{color:var(--ziegel);margin-right:.4em}.haeuser ol{margin-top:10px}.haeuser li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:8px;padding:5px 0;border-bottom:1px solid var(--linie);font-size:16px}
+article:target{background:light-dark(#fdf3cf,#1c323b);box-shadow:0 0 0 12px light-dark(#fdf3cf,#1c323b)}
+.ausfuehrlich{margin:88px 0 0}.ausfuehrlich+.hof{margin-top:32px}.hof h3{font-size:32px}.familie{scroll-margin-top:80px}
+.sprung{max-width:none;display:flex;flex-wrap:wrap;gap:4px 18px}.sprung a{padding:6px 0}
+.hoffamilien{columns:4 230px;column-gap:40px;margin-bottom:16px}.hoffamilien div{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--linie)}.hoffamilien dt{font-weight:700}.hoffamilien a{display:block;font-size:15px;padding:2px 0}
+@media(max-width:700px){th,td{padding:7px 4px;font-size:15px}}
+summary{cursor:pointer;font-weight:600;color:var(--link);padding:12px 0;min-height:44px}
+.register{margin-top:88px}

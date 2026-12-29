@@ -192,6 +192,31 @@ ausgewertet:
     titel: "Johann Muggenthaler: Dorf und Pfarrei Untertraubenbach, S. 3 und 4"
     art: Buch
     hinweis: "Als Kopie im Familienbesitz gelesen, Erscheinungsjahr noch offen."
+  - id: ffw-chronik
+    kurz: "Festschrift Feuerwehr 1992, Bucher und Aumer"
+    titel: "Alfred Bucher, Georg Aumer: Chronik der Freiwilligen Feuerwehr Obertraubenbach, S. 37 bis 64"
+    art: Festschrift
+    hinweis: "In: 100 Jahre Freiwillige Feuerwehr Obertraubenbach, Festschrift 1992. Druckt Briefe von 1892 und 1893 aus dem Staatsarchiv Amberg ab (Bezirksamt Cham 2885)."
+  - id: bucher-gemeinde
+    kurz: "Festschrift 1992, Bucher"
+    titel: "Alfred Bucher: Die geschichtliche Entwicklung der ehemaligen Gemeinde Obertraubenbach, mit Ortsnamen und Sagen, S. 65 bis 78"
+    art: Festschrift
+    hinweis: "In derselben Festschrift von 1992."
+  - id: muggenthaler-schafkrieg
+    kurz: "Festschrift 1992, Muggenthaler"
+    titel: "Hans Muggenthaler: Der Schafkrieg zu Obertraubenbach, S. 79 und 80"
+    art: Festschrift
+    hinweis: "In derselben Festschrift von 1992. Muggenthaler (1885 bis 1968) stammte aus Untertraubenbach. Er nennt das Archiv des Historischen Vereins für Oberpfalz und Regensburg, A A 0/1280."
+  - id: lausser-hoefe
+    kurz: "Festschrift 1992, Lausser (Höfechronik)"
+    titel: "Hans Lausser: Chronik der Höfe im Bereich der Freiwilligen Feuerwehr Obertraubenbach, S. 81 bis 108"
+    art: Festschrift
+    hinweis: "In derselben Festschrift von 1992. Aus Briefprotokollen in Amberg und Landshut und den Kirchenbüchern von Schorndorf, Untertraubenbach und Roding."
+  - id: ritscher-schusterhof
+    kurz: "Festschrift 1992, Ritscher"
+    titel: "Berta Ritscher: Der Schusterhof in Obertraubenbach, S. 109 bis 111"
+    art: Festschrift
+    hinweis: "In derselben Festschrift von 1992."
 
 # Noch nicht eingesehen, aber vielversprechend
 offen:
@@ -209,5 +234,5 @@ offen:
     warum: "Teils auf Matricula online. Heiraten und Taufen aus Obertraubenbach stehen im 18. und 19. Jahrhundert in Roding, aus Wulting in Schorndorf, ab etwa 1891 in Untertraubenbach."
   - titel: "Akten des Landgerichts Cham und Kataster im Staatsarchiv Amberg"
     warum: "Eltern, Hof und Vermögen der Personen im Namensregister, dazu Hausnamen und Besitzerfolgen."
-  - titel: "Protokollbücher und Festschriften der Vereine"
-    warum: "Gründungsjahr der Feuerwehr, Feste, Namen."
+  - titel: "Protokollbücher der Feuerwehr und weitere Festschriften, zum Beispiel von 2017"
+    warum: "Was seit 1992 geschah, und Einzelheiten zu älteren Festen."

@@ -4,10 +4,10 @@ orte:
   - { name: Obertraubenbach, text: "Namensgeber der Gemeinde, 1306 mit Namen genannt." }
   - { name: Nanzing, text: "Lange Sitz der Gemeinde. Das Regensburger Reichsstift Obermünster hatte hier eine Propstei und viel Grundbesitz. Zu den Abgaben gehörte ein Wachszins. Nach Muggenthaler saß hier auch eine Familie von Dienstleuten der Markgrafen.", quellen: [wp-obertraubenbach, hdbg, muggenthaler] }
   - { name: Hötzing, text: "Gut und Schloss, seit 1946 bei Obertraubenbach.", quellen: [wp-hoetzing] }
-  - { name: Haid am Bühl, text: "Seit 1946 bei Obertraubenbach." }
-  - { name: Kernmühle, text: "Seit 1946 bei Obertraubenbach." }
-  - { name: Achterlingshof }
-  - { name: Blendlseigen }
-  - { name: Greinerhäusl }
-  - { name: Hartlsölden }
-  - { name: Wulting, text: "Im 19. Jahrhundert leben hier unter anderem ein Häusler, ein Hirte und ein Schuhmacher.", quellen: [gda-heirat] }
+  - { name: Haid am Bühl, text: "1789 von Stefan Steger gegründet, seit 1946 bei Obertraubenbach. Bühl heißt Anhöhe, Haid steht für trockenen, steinigen Boden.", quellen: [bucher-gemeinde] }
+  - { name: Kernmühle, text: "Auch Hötzinger Mühle. Gehörte dem Kloster Schönthal, seit 1946 bei Obertraubenbach.", quellen: [bucher-gemeinde, lausser-hoefe] }
+  - { name: Achterlingshof, text: "Hof des Achterling, 1567 als Achteringshof genannt. Vermutlich um 1500 gerodet.", quellen: [bucher-gemeinde, lausser-hoefe] }
+  - { name: Biendlseigen, text: "Um 1868 von Alois Biendl gebaut, seit 1875 eigener Ortsname. Manche Verzeichnisse schreiben Blendlseigen.", quellen: [bucher-gemeinde, lausser-hoefe] }
+  - { name: Greinerhäusl, text: "1808 gegründet, vom Achterlingshof abgetrennt.", quellen: [bucher-gemeinde] }
+  - { name: Hartlsölden, text: "1830 gegründet. Hartl ist eine Kurzform von Leonhard, eine Sölde war ein kleiner Hof.", quellen: [bucher-gemeinde] }
+  - { name: Wulting, text: "Schon um 1270 mit drei Höfen genannt. Bis 1945 Teil der Gemeinde Penting, dann auf eigenen Wunsch bei Obertraubenbach. Im 19. Jahrhundert leben hier unter anderem ein Häusler, ein Hirte und ein Schuhmacher.", quellen: [gda-heirat, bucher-gemeinde] }

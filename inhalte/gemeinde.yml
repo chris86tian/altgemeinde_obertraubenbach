@@ -1,0 +1,27 @@
+# Einwohner und Bürgermeister der alten Gemeinde nach Alfred Bucher (Festschrift 1992, S. 69 und 70)
+quellen: [bucher-gemeinde]
+einwohner:
+  jahre: [1835, 1868, 1888, 1925, 1950, 1961]
+  orte:
+    - [Obertraubenbach, 101, 111, 130, 116, 141, 115]
+    - [Nanzing, 115, 131, 96, 94, 104, 77]
+    - [Achterlingshof, 18, 5, 7, 7, 8, 4]
+    - [Greinerhäusl, null, 7, 12, 10, 9, 9]
+    - [Hartlsölden, null, 6, 4, 6, 5, 3]
+    - [Biendlseigen, null, null, null, null, 6, 7]
+    - [Haid am Bühl, 27, 31, 29, 32, 25, 31]
+    - [Hötzing, 43, 52, 26, 28, 14, 5]
+    - [Kernmühle, 7, 9, 7, 6, 4, 5]
+    - [Wulting, 53, 68, 67, 44, 77, 51]
+  hinweis: "Wo eine Zahl fehlt, sind die Bewohner bei Nanzing mitgezählt oder den Ort gab es noch nicht. Haid am Bühl, Hötzing, Kernmühle und Wulting gehörten erst ab 1946 zur Gemeinde."
+buergermeister:
+  - ["1888 bis 1894", Martin Sturm, Nanzing]
+  - ["1894 bis 1900", Johann Hornauer, Obertraubenbach]
+  - ["1900 bis 1906", Johann Hölzl, Obertraubenbach]
+  - ["1906 bis 1912", Josef Hornauer, Obertraubenbach]
+  - ["1912 bis 1924", Xaver Schmidbauer, Nanzing]
+  - ["1924 bis 1933", Josef Nerf, Nanzing]
+  - ["1933 bis 1945", Max Ruhland, Obertraubenbach]
+  - ["1945 bis 1952", Josef Brunner, Nanzing]
+  - ["1952 bis 1958", Josef Nerf, Nanzing]
+  - ["1958 bis 1971", Max Ruhland, Obertraubenbach]

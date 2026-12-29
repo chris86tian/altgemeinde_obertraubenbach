@@ -27,6 +27,8 @@ export function lade() {
     hoefe: ordner('hoefe'),
     familien: ordner('familien'),
     orte: yml('orte.yml'),
+    anwesen: yml('anwesen.yml'),
+    gemeinde: yml('gemeinde.yml'),
     namen: yml('namen.yml'),
     gefallene: yml('gefallene.yml'),
     quellen: yml('quellen.yml'),
@@ -50,11 +52,26 @@ export function lade() {
     if (!e.titel || !e.zeit || !e.text) fehler.push(`${e.datei}: titel, zeit oder Text fehlt.`)
   }
   for (const m of daten.momente) {
+    // Erzähltes braucht eine Einwilligung, Nacherzähltes aus Büchern eine Quelle
+    if (m.art === 'nacherzählt') { pruefeQuellen(m.datei, m.quellen); continue }
     if (m.einwilligung !== 'ja' && m.einwilligung !== true) fehler.push(`${m.datei}: ohne schriftliche Einwilligung nicht veröffentlichen.`)
   }
   pruefeQuellen('orte.yml', daten.orte.quellen)
   for (const o of daten.orte.orte) if (o.quellen) pruefeQuellen(`orte.yml (${o.name})`, o.quellen)
   const ortsnamen = daten.orte.orte.map(o => o.name)
+  pruefeQuellen('anwesen.yml', daten.anwesen.quellen)
+  pruefeQuellen('gemeinde.yml', daten.gemeinde.quellen)
+  for (const o of daten.anwesen.anwesen) {
+    if (!ortsnamen.includes(o.ort)) fehler.push(`anwesen.yml: Ort "${o.ort}" steht nicht in orte.yml.`)
+    for (const h of o.haeuser) {
+      const wo = `anwesen.yml (${o.ort} Nr. ${h.nr})`
+      if (h.hof && !daten.hoefe.some(x => x.id === h.hof)) fehler.push(`${wo}: hof "${h.hof}" gibt es nicht in inhalte/hoefe/.`)
+      for (const [zeit, name] of h.besitzer) {
+        if (!name) fehler.push(`${wo}: Name eines Besitzers fehlt.`)
+        if (Number(String(zeit).match(/\d{4}/)?.[0]) > 1946) fehler.push(`${wo}: Besitzwechsel nach 1946 bitte weglassen (${zeit}).`)
+      }
+    }
+  }
   for (const p of daten.namen.personen) {
     const wo = `namen.yml (${p.vorname} ${p.name})`
     pruefeQuellen(wo, p.quelle && [p.quelle])
