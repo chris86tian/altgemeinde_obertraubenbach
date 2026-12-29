@@ -2,7 +2,7 @@
 name: Schusterhof
 ort: Obertraubenbach
 status: überliefert
-quellen: [ritscher-schusterhof, lausser-hoefe]
+quellen: [ritscher-schusterhof, lausser-hoefe, polizei-2012]
 offen: "Ob der Hausname wirklich auf Martin Schuster zurückgeht. Die Forscherin Berta Ritscher hält das für denkbar, nicht für bewiesen. Auch die Zeit um 1700 ist lückenhaft: Laut Höfechronik tauschte Hans Ulrich Kagermayer 1694 auf den Urbanhof (Nr. 13)."
 besitzer:
   - { zeit: "1388", name: "Hirel Chlenauer" }
@@ -23,3 +23,5 @@ besitzer:
 Der Hof mit der längsten bekannten Geschichte im Dorf, Hausnummer 16, auch Zenger Gut. Von 1417 an gehörte er dem Stift St. Johann in Regensburg, die Bauern hatten ihn zu Erbrecht. Wer übernahm, musste zahlen. Wolfgang Pärzl konnte das nicht und sagte dem Stift lieber nichts. Erst sein Nachfolger beglich 1789 die Schulden für beide.
 
 1836 hatte das Haus noch ein Dach aus Holzschindeln. Unter Johann Hornauer wurde aus dem Viertelhof ein halber. Das alte Wohnstallhaus war bis 1978 bewohnt. 1985 und 1986 wurde es abgetragen, um es an einem anderen Ort wieder aufzubauen.
+
+Lorenz Hornauer, der den Hof zuletzt führte, wird seit August 2011 vermisst.
